@@ -62,6 +62,13 @@ textarea {
   margin-bottom: 22px;
 }
 
+.stats-row {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
 .eyebrow {
   margin: 0 0 8px;
   color: var(--accent);
@@ -91,6 +98,10 @@ h1 {
   font-size: 1.25rem;
   font-weight: 800;
   line-height: 1.2;
+}
+
+.accuracy-card span:first-child {
+  color: var(--accent-strong);
 }
 
 .meta-row {
@@ -330,6 +341,14 @@ h1 {
 
   .progress-card {
     text-align: left;
+  }
+
+  .stats-row {
+    justify-content: stretch;
+  }
+
+  .stats-row .progress-card {
+    flex: 1 1 138px;
   }
 
   .actions {

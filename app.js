@@ -11,6 +11,8 @@ const state = {
   queue: [],
   shown: 0,
   currentNumber: 0,
+  scoredTotal: 0,
+  correctTotal: 0,
   current: null,
   selected: new Set(),
   locked: false,
@@ -18,6 +20,8 @@ const state = {
 
 const elements = {
   progressText: document.querySelector("#progressText"),
+  accuracyText: document.querySelector("#accuracyText"),
+  accuracyDetail: document.querySelector("#accuracyDetail"),
   typeBadge: document.querySelector("#typeBadge"),
   groupText: document.querySelector("#groupText"),
   questionText: document.querySelector("#questionText"),
@@ -81,6 +85,17 @@ function resetFeedback() {
 
 function renderProgress() {
   elements.progressText.textContent = `${state.currentNumber} / ${QUESTIONS.length}`;
+}
+
+function renderAccuracy() {
+  if (state.scoredTotal === 0) {
+    elements.accuracyText.textContent = "--";
+  } else {
+    const percent = Math.round((state.correctTotal / state.scoredTotal) * 100);
+    elements.accuracyText.textContent = `${percent}%`;
+  }
+
+  elements.accuracyDetail.textContent = `${state.correctTotal} / ${state.scoredTotal} 已判分`;
 }
 
 function renderQuestion() {
@@ -228,12 +243,18 @@ function submitAnswer() {
   }
 
   const isCorrect = sameAnswer(state.selected, state.current.answer);
+  state.scoredTotal += 1;
+  if (isCorrect) {
+    state.correctTotal += 1;
+  }
   markAnswerOptions();
   showFeedback(isCorrect);
+  renderAccuracy();
   renderProgress();
 }
 
 elements.submitBtn.addEventListener("click", submitAnswer);
 elements.nextBtn.addEventListener("click", renderQuestion);
 
+renderAccuracy();
 renderQuestion();
