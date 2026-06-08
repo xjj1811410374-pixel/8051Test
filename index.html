@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>微机原理刷题</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="quiz-panel" aria-live="polite">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">微机原理与单片机基础</p>
+            <h1>随机刷题</h1>
+          </div>
+          <div class="progress-card" aria-label="刷题进度">
+            <span id="progressText">0 / 183</span>
+            <span>本轮</span>
+          </div>
+        </header>
+
+        <div class="meta-row">
+          <span id="typeBadge" class="badge">题型</span>
+          <span id="groupText" class="group-text">正在加载题库</span>
+        </div>
+
+        <article class="question-area">
+          <p id="questionText" class="question-text">正在读取题目...</p>
+          <div id="optionsList" class="options-list"></div>
+          <div id="fillArea" class="fill-area" hidden>
+            <textarea
+              id="fillDraft"
+              rows="4"
+              placeholder="可以在这里写下自己的答案，也可以直接查看标准答案。"
+            ></textarea>
+          </div>
+        </article>
+
+        <section id="feedback" class="feedback" hidden>
+          <div id="resultTitle" class="result-title"></div>
+          <div class="answer-line">
+            <span>正确答案</span>
+            <strong id="answerText"></strong>
+          </div>
+          <p id="explanationText" class="explanation"></p>
+        </section>
+
+        <footer class="actions">
+          <button id="submitBtn" class="primary-btn" type="button">提交答案</button>
+          <button id="nextBtn" class="secondary-btn" type="button">下一题</button>
+        </footer>
+      </section>
+    </main>
+
+    <script src="questions.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
