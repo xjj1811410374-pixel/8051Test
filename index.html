@@ -31,6 +31,13 @@
           <span id="groupText" class="group-text">正在加载题库</span>
         </div>
 
+        <div class="mode-row" role="group" aria-label="刷题模式">
+          <button id="allModeBtn" class="mode-btn is-active" type="button">全部题库</button>
+          <button id="wrongModeBtn" class="mode-btn" type="button">
+            错题集 <span id="wrongCount">0</span>
+          </button>
+        </div>
+
         <article class="question-area">
           <p id="questionText" class="question-text">正在读取题目...</p>
           <div id="optionsList" class="options-list"></div>
@@ -53,6 +60,7 @@
         </section>
 
         <footer class="actions">
+          <button id="prevBtn" class="secondary-btn" type="button">上一题</button>
           <button id="submitBtn" class="primary-btn" type="button">提交答案</button>
           <button id="nextBtn" class="secondary-btn" type="button">下一题</button>
         </footer>
