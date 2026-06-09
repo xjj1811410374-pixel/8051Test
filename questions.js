@@ -440,7 +440,7 @@ window.QUESTION_BANK = [
     "group": "第1组  数制、机器数、ASCII与BCD",
     "type": "single",
     "prompt": "35+68在8位微型计算机中进行BCD运算，最终结果是__________。",
-    "explanation": "BCD中35+68=103；8位低字节为03H，并产生进位1。",
+    "explanation": "按老师给出的8位BCD运算口径，35H+68H经DA A调整后，累加器低8位结果为03H，百位进位另由进位位表示，因此最终选03H。",
     "options": [
       {
         "key": "A",
@@ -460,7 +460,7 @@ window.QUESTION_BANK = [
       }
     ],
     "answer": [
-      "C"
+      "B"
     ]
   },
   {
@@ -897,7 +897,7 @@ window.QUESTION_BANK = [
     "group": "第1组  数制、机器数、ASCII与BCD",
     "type": "judge",
     "prompt": "无符号数的原码、反码、补码形式均相同。_________",
-    "explanation": "无符号数不涉及符号位，通常按普通二进制理解。",
+    "explanation": "无符号数只有原码，不讨论反码和补码形式。",
     "options": [
       {
         "key": "A",
@@ -909,7 +909,7 @@ window.QUESTION_BANK = [
       }
     ],
     "answer": [
-      "A"
+      "B"
     ]
   },
   {
