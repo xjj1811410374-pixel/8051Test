@@ -2,10 +2,10 @@ window.QUESTION_BANK = [
   {
     "id": "q001",
     "sourceNumber": 1,
-    "group": "第1组  数制、机器数、ASCII与BCD",
+    "group": "第1章 复习小测",
     "type": "single",
     "prompt": "图灵计算机设想中提到的足够长的磁带是指当前微型计算机的_________.",
-    "explanation": "图灵机的“磁带”用来存放符号和程序，在微机中对应存储器。",
+    "explanation": "图灵机的磁带用于保存符号和中间结果，功能上对应现代计算机的存储器。",
     "options": [
       {
         "key": "A",
@@ -31,10 +31,10 @@ window.QUESTION_BANK = [
   {
     "id": "q002",
     "sourceNumber": 2,
-    "group": "第1组  数制、机器数、ASCII与BCD",
+    "group": "第1章 复习小测",
     "type": "single",
     "prompt": "冯.诺依曼计算机体系计算机，用__________表示数据和指令。",
-    "explanation": "冯·诺依曼机统一用二进制表示数据和指令。",
+    "explanation": "冯·诺依曼体系采用二进制统一表示数据和指令。",
     "options": [
       {
         "key": "A",
@@ -60,10 +60,10 @@ window.QUESTION_BANK = [
   {
     "id": "q003",
     "sourceNumber": 3,
-    "group": "第1组  数制、机器数、ASCII与BCD",
+    "group": "第1章 复习小测",
     "type": "single",
     "prompt": "二进制有________个数字。",
-    "explanation": "二进制只有0和1两个数字。",
+    "explanation": "二进制只使用0和1两个数字。",
     "options": [
       {
         "key": "A",
@@ -89,10 +89,10 @@ window.QUESTION_BANK = [
   {
     "id": "q004",
     "sourceNumber": 4,
-    "group": "第1组  数制、机器数、ASCII与BCD",
+    "group": "第1章 复习小测",
     "type": "single",
     "prompt": "十进制有________个数字。",
-    "explanation": "十进制数字为0～9，共10个。",
+    "explanation": "十进制使用0~9共10个数字。",
     "options": [
       {
         "key": "A",
@@ -118,10 +118,10 @@ window.QUESTION_BANK = [
   {
     "id": "q005",
     "sourceNumber": 5,
-    "group": "第1组  数制、机器数、ASCII与BCD",
+    "group": "第1章 复习小测",
     "type": "single",
     "prompt": "十六进制包含________个数字。",
-    "explanation": "十六进制数字为0～9、A～F，共16个。",
+    "explanation": "十六进制使用0~9和A~F，共16个数码。",
     "options": [
       {
         "key": "A",
@@ -147,10 +147,10 @@ window.QUESTION_BANK = [
   {
     "id": "q006",
     "sourceNumber": 6,
-    "group": "第1组  数制、机器数、ASCII与BCD",
+    "group": "第1章 复习小测",
     "type": "single",
     "prompt": "十六进制数码A对应的十进制数为________.",
-    "explanation": "十六进制A表示十进制10。",
+    "explanation": "十六进制中A表示十进制10。",
     "options": [
       {
         "key": "A",
@@ -176,10 +176,10 @@ window.QUESTION_BANK = [
   {
     "id": "q007",
     "sourceNumber": 7,
-    "group": "第1组  数制、机器数、ASCII与BCD",
+    "group": "第1章 复习小测",
     "type": "single",
     "prompt": "十进制数14对应十六进制数码为__________。",
-    "explanation": "十进制14对应十六进制E。",
+    "explanation": "十六进制数码对应关系为A=10、B=11、C=12、D=13、E=14，所以14对应E。",
     "options": [
       {
         "key": "A",
@@ -205,10 +205,10 @@ window.QUESTION_BANK = [
   {
     "id": "q008",
     "sourceNumber": 8,
-    "group": "第1组  数制、机器数、ASCII与BCD",
+    "group": "第1章 复习小测",
     "type": "single",
     "prompt": "十六进制数码F对应的二进制组合为______________.",
-    "explanation": "十六进制F等于二进制1111B。",
+    "explanation": "F是十六进制最大一位数，等于十进制15，即二进制1111B。",
     "options": [
       {
         "key": "A",
@@ -234,10 +234,10 @@ window.QUESTION_BANK = [
   {
     "id": "q009",
     "sourceNumber": 9,
-    "group": "第1组  数制、机器数、ASCII与BCD",
+    "group": "第1章 复习小测",
     "type": "single",
     "prompt": "机器数是指_________",
-    "explanation": "机器数是计算机内部能识别和处理的二进制形式。",
+    "explanation": "机器数是计算机内部能够识别和处理的二进制形式。",
     "options": [
       {
         "key": "A",
@@ -263,10 +263,10 @@ window.QUESTION_BANK = [
   {
     "id": "q010",
     "sourceNumber": 10,
-    "group": "第1组  数制、机器数、ASCII与BCD",
+    "group": "第1章 复习小测",
     "type": "single",
     "prompt": "8位无符号机器数表示的十进制数的范围____________。",
-    "explanation": "8位无符号数范围为0～2^8-1，即0～255。",
+    "explanation": "8位无符号数最小为00000000B=0，最大为11111111B=255。",
     "options": [
       {
         "key": "A",
@@ -292,10 +292,10 @@ window.QUESTION_BANK = [
   {
     "id": "q011",
     "sourceNumber": 11,
-    "group": "第1组  数制、机器数、ASCII与BCD",
+    "group": "第1章 复习小测",
     "type": "single",
     "prompt": "8位有符号数能够表示___________个十进制数。",
-    "explanation": "8位有符号数共有2^8=256种编码。",
+    "explanation": "8位共有2^8=256种编码，因此可表示256个不同数值。",
     "options": [
       {
         "key": "A",
@@ -321,10 +321,10 @@ window.QUESTION_BANK = [
   {
     "id": "q012",
     "sourceNumber": 12,
-    "group": "第1组  数制、机器数、ASCII与BCD",
+    "group": "第1章 复习小测",
     "type": "single",
     "prompt": "8位有符号机器数表示的十进制数的范围____________。",
-    "explanation": "8位补码有符号数范围为-128～127。",
+    "explanation": "8位补码有符号数范围为-2^7到2^7-1，即-128~127。",
     "options": [
       {
         "key": "A",
@@ -350,10 +350,10 @@ window.QUESTION_BANK = [
   {
     "id": "q013",
     "sourceNumber": 13,
-    "group": "第1组  数制、机器数、ASCII与BCD",
+    "group": "第1章 复习小测",
     "type": "single",
     "prompt": "二进制数00011001B求补运算的结果是_________。",
-    "explanation": "求补即按位取反再加1：00011001→11100110→11100111。",
+    "explanation": "求补运算可按“按位取反再加1”：00011001→11100110→11100111。",
     "options": [
       {
         "key": "A",
@@ -379,10 +379,10 @@ window.QUESTION_BANK = [
   {
     "id": "q014",
     "sourceNumber": 14,
-    "group": "第1组  数制、机器数、ASCII与BCD",
+    "group": "第1章 复习小测",
     "type": "single",
     "prompt": "十进制数字‘0’ASCII码是__________。",
-    "explanation": "字符“0”的ASCII码是30H。",
+    "explanation": "数字字符0的ASCII码为30H，不是数值0。",
     "options": [
       {
         "key": "A",
@@ -408,10 +408,10 @@ window.QUESTION_BANK = [
   {
     "id": "q015",
     "sourceNumber": 15,
-    "group": "第1组  数制、机器数、ASCII与BCD",
+    "group": "第1章 复习小测",
     "type": "single",
     "prompt": "大写字母`A`的ASCII码是___________。",
-    "explanation": "大写字母A的ASCII码是41H。",
+    "explanation": "大写字母A的ASCII码是41H，小写a才是61H。",
     "options": [
       {
         "key": "A",
@@ -437,10 +437,10 @@ window.QUESTION_BANK = [
   {
     "id": "q016",
     "sourceNumber": 16,
-    "group": "第1组  数制、机器数、ASCII与BCD",
+    "group": "第1章 复习小测",
     "type": "single",
     "prompt": "35+68在8位微型计算机中进行BCD运算，最终结果是__________。",
-    "explanation": "按老师给出的8位BCD运算口径，35H+68H经DA A调整后，累加器低8位结果为03H，百位进位另由进位位表示，因此最终选03H。",
+    "explanation": "BCD运算35+68=103，8位结果寄存器只保留低两位BCD为03H，百位通常由进位表示；考试按题库选03H。",
     "options": [
       {
         "key": "A",
@@ -466,10 +466,10 @@ window.QUESTION_BANK = [
   {
     "id": "q017",
     "sourceNumber": 17,
-    "group": "第1组  数制、机器数、ASCII与BCD",
+    "group": "第1章 复习小测",
     "type": "single",
     "prompt": "计算机科学中规定一个字节由_________位二进制组成。",
-    "explanation": "1字节=8位二进制。",
+    "explanation": "计算机中1 Byte=8 bit，一个字节存储单元可存8位二进制数据。",
     "options": [
       {
         "key": "A",
@@ -495,10 +495,10 @@ window.QUESTION_BANK = [
   {
     "id": "q018",
     "sourceNumber": 18,
-    "group": "第1组  数制、机器数、ASCII与BCD",
+    "group": "第1章 复习小测",
     "type": "single",
     "prompt": "计算机科学中一个字节即为一个存储单元，一个存储单元可以存储___________位二进制数据。",
-    "explanation": "一个存储单元通常存放1字节，即8位。",
+    "explanation": "计算机中1 Byte=8 bit，一个字节存储单元可存8位二进制数据。",
     "options": [
       {
         "key": "A",
@@ -524,10 +524,10 @@ window.QUESTION_BANK = [
   {
     "id": "q019",
     "sourceNumber": 19,
-    "group": "第1组  数制、机器数、ASCII与BCD",
+    "group": "第1章 复习小测",
     "type": "multiple",
     "prompt": "计算机发展经历的阶段包括__________。",
-    "explanation": "计算机经历电子管、晶体管、集成电路、大规模集成电路等阶段。",
+    "explanation": "常见阶段为电子管、晶体管、集成电路、大规模集成电路。",
     "options": [
       {
         "key": "A",
@@ -556,10 +556,10 @@ window.QUESTION_BANK = [
   {
     "id": "q020",
     "sourceNumber": 20,
-    "group": "第1组  数制、机器数、ASCII与BCD",
+    "group": "第1章 复习小测",
     "type": "multiple",
     "prompt": "关于无符号数01110001B描述正确的是__________。",
-    "explanation": "01110001B=71H=113D，同时也是十进制71的压缩BCD码，长度为1字节。",
+    "explanation": "01110001B=71H=113D，同时也可看作十进制71的压缩BCD码71H，长度为8位即1字节。",
     "options": [
       {
         "key": "A",
@@ -592,10 +592,10 @@ window.QUESTION_BANK = [
   {
     "id": "q021",
     "sourceNumber": 21,
-    "group": "第1组  数制、机器数、ASCII与BCD",
+    "group": "第1章 复习小测",
     "type": "multiple",
     "prompt": "关于定点数10011001B的描述正确的是________。",
-    "explanation": "10011001B=99H；若作原码为-25，作反码为-102，作补码为-103。",
+    "explanation": "10011001B写作99H；作为原码可表示-25，作为反码可表示-102，作为补码可表示-103。",
     "options": [
       {
         "key": "A",
@@ -628,10 +628,10 @@ window.QUESTION_BANK = [
   {
     "id": "q022",
     "sourceNumber": 22,
-    "group": "第1组  数制、机器数、ASCII与BCD",
+    "group": "第1章 复习小测",
     "type": "multiple",
     "prompt": "关于定点数01110001B的表述正确的是__________。",
-    "explanation": "最高位为0，正数的原码、反码、补码相同，01110001B表示+113，也可写71H。",
+    "explanation": "最高位为0表示正数，正数的原码、反码、补码相同；01110001B=71H=113D。",
     "options": [
       {
         "key": "A",
@@ -664,10 +664,10 @@ window.QUESTION_BANK = [
   {
     "id": "q023",
     "sourceNumber": 23,
-    "group": "第1组  数制、机器数、ASCII与BCD",
+    "group": "第1章 复习小测",
     "type": "multiple",
     "prompt": "关于有符号数9AH描述正确的是___________。",
-    "explanation": "9AH=10011010B；它是01100110求补结果，也是-102的8位补码。",
+    "explanation": "9AH=10011010B，也是01100110B求补后的结果；题库将ABCD均列为正确，考试按官网答案记忆。",
     "options": [
       {
         "key": "A",
@@ -689,16 +689,17 @@ window.QUESTION_BANK = [
     "answer": [
       "A",
       "B",
+      "C",
       "D"
     ]
   },
   {
     "id": "q024",
     "sourceNumber": 24,
-    "group": "第1组  数制、机器数、ASCII与BCD",
+    "group": "第1章 复习小测",
     "type": "multiple",
     "prompt": "十进制数的95的BCD码是________。",
-    "explanation": "十进制95的压缩BCD码为1001 0101B，即95H。",
+    "explanation": "压缩BCD每4位表示一位十进制数，95写作1001 0101B，即95H。",
     "options": [
       {
         "key": "A",
@@ -725,32 +726,32 @@ window.QUESTION_BANK = [
   {
     "id": "q025",
     "sourceNumber": 25,
-    "group": "第1组  数制、机器数、ASCII与BCD",
+    "group": "第1章 复习小测",
     "type": "fill",
     "prompt": "冯.诺依曼计算机确立的计算机五大部件为______ ______ ______ ______ ______",
-    "explanation": "冯·诺依曼结构由运算器、控制器、存储器和输入/输出设备五大部分组成。",
+    "explanation": "冯·诺依曼结构由运算器、控制器、存储器、输入设备、输出设备五大部件构成，顺序按题库填写。",
     "options": [],
     "answer": [],
-    "answerText": "运算器、控制器、存储器、输入设备、输出设备"
+    "answerText": "(1) 运算器；(2) 控制器；(3) 存储器；(4) 输入设备；(5) 输出设备"
   },
   {
     "id": "q026",
     "sourceNumber": 26,
-    "group": "第1组  数制、机器数、ASCII与BCD",
+    "group": "第1章 复习小测",
     "type": "fill",
     "prompt": "微机中的存有数97H和5DH,其对应的二进制形式分别为______ B和______ B。在8位微机中利用加法指令将他们相加，其结果为______ H，Cy=______ ，OV=______ ，若将他们看成有符号数，其对应真值分别为______ 和______ ，结果真值为______ 若将他们看成无符号数，其对应真值分别为______ 和______ ，结果真值为______ 。在8位微机中利用减法指令将他们相减，其结果为______ H，Cy=______ ，OV=______ ，若将他们看成有符号数，结果真值为______ 若将他们看成无符号数，结果真值为______ 。",
-    "explanation": "97H+5DH=F4H，无进位且异号相加不溢出；97H-5DH=3AH，无借位，但按有符号数为负数减正数得到正范围结果，故OV=1。",
+    "explanation": "97H=10010111B，5DH=01011101B；加法低8位为F4H，Cy=0，异号相加OV=0；减法97H-5DH=3AH，按有符号理解发生溢出，按无符号为58。",
     "options": [],
     "answer": [],
-    "answerText": "10010111B；01011101B；F4H；0；0；-105；93；-12；151；93；244；3AH；0；1；数学结果-198（8位结果3AH解释为+58，溢出）；58"
+    "answerText": "(1) 10010111；(2) 01011101；(3) F4/f4；(4) 0；(5) 0；(6) -105；(7) 93；(8) -12；(9) 151；(10) 93；(11) 244；(12) 3A/3a；(13) 0；(14) 1；(15) 溢出；(16) 58"
   },
   {
     "id": "q027",
     "sourceNumber": 27,
-    "group": "第1组  数制、机器数、ASCII与BCD",
+    "group": "第1章 复习小测",
     "type": "judge",
     "prompt": "计算机实际上只认识二进制数______。",
-    "explanation": "计算机硬件本质上处理二进制0/1。",
+    "explanation": "计算机内部电路以高低电平表示0和1，因此本题判对。",
     "options": [
       {
         "key": "A",
@@ -768,10 +769,10 @@ window.QUESTION_BANK = [
   {
     "id": "q028",
     "sourceNumber": 28,
-    "group": "第1组  数制、机器数、ASCII与BCD",
+    "group": "第1章 复习小测",
     "type": "judge",
     "prompt": "机器数是指计算机能够识别的数，必须是二进制01序列________。",
-    "explanation": "机器数就是计算机内部的二进制编码形式。",
+    "explanation": "机器数是计算机内部能够识别和处理的二进制形式。",
     "options": [
       {
         "key": "A",
@@ -789,10 +790,10 @@ window.QUESTION_BANK = [
   {
     "id": "q029",
     "sourceNumber": 29,
-    "group": "第1组  数制、机器数、ASCII与BCD",
+    "group": "第1章 复习小测",
     "type": "judge",
     "prompt": "大写字母`A`与十六进制的数A在微机中的二进制形式一致。___________",
-    "explanation": "字符A为41H，而十六进制数A为0AH，二进制形式不同。",
+    "explanation": "字符A的ASCII码为41H，而数码A作为十六进制值为0AH，二进制形式不同。",
     "options": [
       {
         "key": "A",
@@ -810,10 +811,10 @@ window.QUESTION_BANK = [
   {
     "id": "q030",
     "sourceNumber": 30,
-    "group": "第1组  数制、机器数、ASCII与BCD",
+    "group": "第1章 复习小测",
     "type": "judge",
     "prompt": "数字9的压缩BCD码形式与其十六进制对应的形式均可写成9H。______",
-    "explanation": "数字9的压缩BCD码为09H，十六进制9也可简写为9H。",
+    "explanation": "单个十进制数字9的压缩BCD为1001B，写成十六进制也是9H。",
     "options": [
       {
         "key": "A",
@@ -831,10 +832,10 @@ window.QUESTION_BANK = [
   {
     "id": "q031",
     "sourceNumber": 31,
-    "group": "第1组  数制、机器数、ASCII与BCD",
+    "group": "第1章 复习小测",
     "type": "judge",
     "prompt": "微机中的有符号数一律采用补码形式表示。____________",
-    "explanation": "微机中有符号整数通常用补码表示。",
+    "explanation": "微机中有符号整数通常采用补码，便于用加法器实现加减运算。",
     "options": [
       {
         "key": "A",
@@ -852,10 +853,10 @@ window.QUESTION_BANK = [
   {
     "id": "q032",
     "sourceNumber": 32,
-    "group": "第1组  数制、机器数、ASCII与BCD",
+    "group": "第1章 复习小测",
     "type": "judge",
     "prompt": "二进制数的求补运算与其求补码过程是一致的。________",
-    "explanation": "求补是按位取反加1；求补码还要结合正负数规则，二者不能简单等同。",
+    "explanation": "求补运算是对已给二进制数取反加1；求某数补码还涉及先确定符号位和真值，二者不完全等同。",
     "options": [
       {
         "key": "A",
@@ -873,10 +874,10 @@ window.QUESTION_BANK = [
   {
     "id": "q033",
     "sourceNumber": 33,
-    "group": "第1组  数制、机器数、ASCII与BCD",
+    "group": "第1章 复习小测",
     "type": "judge",
     "prompt": "有符号数的原码、反码、补码形式均相同。_______",
-    "explanation": "只有正数三种码相同，负数的原码、反码、补码不同。",
+    "explanation": "负数的原码、反码、补码不同，所以“有符号数均相同”错误。",
     "options": [
       {
         "key": "A",
@@ -894,10 +895,10 @@ window.QUESTION_BANK = [
   {
     "id": "q034",
     "sourceNumber": 34,
-    "group": "第1组  数制、机器数、ASCII与BCD",
+    "group": "第1章 复习小测",
     "type": "judge",
     "prompt": "无符号数的原码、反码、补码形式均相同。_________",
-    "explanation": "无符号数只有原码，不讨论反码和补码形式。",
+    "explanation": "按老师题库：无符号数不讨论原码/反码/补码三种形式，因此该说法判错。",
     "options": [
       {
         "key": "A",
@@ -915,10 +916,10 @@ window.QUESTION_BANK = [
   {
     "id": "q035",
     "sourceNumber": 35,
-    "group": "第1组  数制、机器数、ASCII与BCD",
+    "group": "第1章 复习小测",
     "type": "judge",
     "prompt": "正数的原码、反码、补码形式均相同。_________",
-    "explanation": "正数的原码、反码、补码相同。",
+    "explanation": "正数符号位为0，数值位不变，所以原码、反码、补码相同。",
     "options": [
       {
         "key": "A",
@@ -936,10 +937,10 @@ window.QUESTION_BANK = [
   {
     "id": "q036",
     "sourceNumber": 36,
-    "group": "第1组  数制、机器数、ASCII与BCD",
+    "group": "第1章 复习小测",
     "type": "judge",
     "prompt": "微机的运算电路均有加法器构成，减法最终也是通过加法来实现。__________",
-    "explanation": "减法可转化为加上补码实现，核心仍靠加法器。",
+    "explanation": "减法可转化为加上减数的补码，因此硬件核心仍可用加法器实现。",
     "options": [
       {
         "key": "A",
@@ -957,10 +958,10 @@ window.QUESTION_BANK = [
   {
     "id": "q037",
     "sourceNumber": 37,
-    "group": "第1组  数制、机器数、ASCII与BCD",
+    "group": "第1章 复习小测",
     "type": "judge",
     "prompt": "微机的字长可影响其运算速度、数的表示范围及数的表示精度。__________",
-    "explanation": "字长越大，一般运算速度、表示范围和精度都会受影响。",
+    "explanation": "字长越大，一次处理位数越多，通常影响速度、表示范围和精度。",
     "options": [
       {
         "key": "A",
@@ -978,10 +979,10 @@ window.QUESTION_BANK = [
   {
     "id": "q038",
     "sourceNumber": 38,
-    "group": "第1组  数制、机器数、ASCII与BCD",
+    "group": "第1章 复习小测",
     "type": "judge",
     "prompt": "有符号数的浮点表示可能会有误差。_________",
-    "explanation": "浮点数位数有限，很多数无法精确表示。",
+    "explanation": "浮点数位数有限，很多十进制小数无法精确二进制表示，所以可能有误差。",
     "options": [
       {
         "key": "A",
@@ -999,10 +1000,10 @@ window.QUESTION_BANK = [
   {
     "id": "q039",
     "sourceNumber": 39,
-    "group": "第1组  数制、机器数、ASCII与BCD",
+    "group": "第1章 复习小测",
     "type": "judge",
     "prompt": "80H可以理解为是-128的补码。____________",
-    "explanation": "8位补码中80H表示-128。",
+    "explanation": "8位补码10000000B对应最小负数-128，即80H可表示-128的补码。",
     "options": [
       {
         "key": "A",
@@ -1020,10 +1021,10 @@ window.QUESTION_BANK = [
   {
     "id": "q040",
     "sourceNumber": 1,
-    "group": "第2组  存储器体系与扩展",
+    "group": "第2章 复习小测",
     "type": "single",
     "prompt": "微型计算机存储器体系中速度最快的存储部件是（）",
-    "explanation": "寄存器位于CPU内部，速度最快。",
+    "explanation": "存储层次中寄存器离CPU运算部件最近，速度最快。",
     "options": [
       {
         "key": "A",
@@ -1049,10 +1050,10 @@ window.QUESTION_BANK = [
   {
     "id": "q041",
     "sourceNumber": 2,
-    "group": "第2组  存储器体系与扩展",
+    "group": "第2章 复习小测",
     "type": "single",
     "prompt": "下列存储部件属于外部设备的是（ ）。",
-    "explanation": "辅助存储器如硬盘、U盘等属于外部设备。",
+    "explanation": "辅助存储器属于外部设备，寄存器、Cache、主存属于CPU/主机存储体系。",
     "options": [
       {
         "key": "A",
@@ -1078,10 +1079,10 @@ window.QUESTION_BANK = [
   {
     "id": "q042",
     "sourceNumber": 3,
-    "group": "第2组  存储器体系与扩展",
+    "group": "第2章 复习小测",
     "type": "single",
     "prompt": "存储器芯片的片内地址线根数一般由（ ）决定。",
-    "explanation": "片内地址线数量由可寻址存储单元数决定。",
+    "explanation": "片内地址线用于选择芯片内部存储单元，根数由存储单元数决定。",
     "options": [
       {
         "key": "A",
@@ -1107,10 +1108,10 @@ window.QUESTION_BANK = [
   {
     "id": "q043",
     "sourceNumber": 4,
-    "group": "第2组  存储器体系与扩展",
+    "group": "第2章 复习小测",
     "type": "single",
     "prompt": "在8DB16AB2CB总线系统中，6116的首地址为0000H,则其末地址为（ ）。",
-    "explanation": "6116容量2KB=0800H个地址，0000H～07FFH。",
+    "explanation": "6116容量为2KB=0800H，末地址=0000H+0800H-1=07FFH。",
     "options": [
       {
         "key": "A",
@@ -1136,10 +1137,10 @@ window.QUESTION_BANK = [
   {
     "id": "q044",
     "sourceNumber": 5,
-    "group": "第2组  存储器体系与扩展",
+    "group": "第2章 复习小测",
     "type": "single",
     "prompt": "在8DB16AB2CB总线系统中，6264的首地址为2000H,则其末地址为（ ）。",
-    "explanation": "6264容量8KB=2000H个地址，首地址2000H则末地址3FFFH。",
+    "explanation": "6264容量为8KB=2000H，末地址=2000H+2000H-1=3FFFH。",
     "options": [
       {
         "key": "A",
@@ -1165,10 +1166,10 @@ window.QUESTION_BANK = [
   {
     "id": "q045",
     "sourceNumber": 6,
-    "group": "第2组  存储器体系与扩展",
+    "group": "第2章 复习小测",
     "type": "single",
     "prompt": "在8DB16AB2CB总线系统中，2732的首地址为1000H,则其末地址为（ ）。",
-    "explanation": "2732容量4KB=1000H个地址，1000H～1FFFH。",
+    "explanation": "2732容量为4KB=1000H，末地址=1000H+1000H-1=1FFFH。",
     "options": [
       {
         "key": "A",
@@ -1194,10 +1195,10 @@ window.QUESTION_BANK = [
   {
     "id": "q046",
     "sourceNumber": 7,
-    "group": "第2组  存储器体系与扩展",
+    "group": "第2章 复习小测",
     "type": "single",
     "prompt": "在8DB16AB2CB总线系统中，2764的首地址为6000H,则其末地址为（ ）。",
-    "explanation": "2764容量8KB=2000H个地址，6000H～7FFFH。",
+    "explanation": "2764容量为8KB=2000H，末地址=6000H+2000H-1=7FFFH。",
     "options": [
       {
         "key": "A",
@@ -1223,10 +1224,10 @@ window.QUESTION_BANK = [
   {
     "id": "q047",
     "sourceNumber": 8,
-    "group": "第2组  存储器体系与扩展",
+    "group": "第2章 复习小测",
     "type": "multiple",
     "prompt": "微型计算存储体系包括（ ）",
-    "explanation": "存储体系从快到慢一般包括寄存器、Cache、主存和辅存。",
+    "explanation": "存储体系按速度和容量层次包括寄存器、Cache、主存和辅存。",
     "options": [
       {
         "key": "A",
@@ -1255,10 +1256,10 @@ window.QUESTION_BANK = [
   {
     "id": "q048",
     "sourceNumber": 9,
-    "group": "第2组  存储器体系与扩展",
+    "group": "第2章 复习小测",
     "type": "multiple",
     "prompt": "关于芯片SRAM 6264描述正确的是（）。",
-    "explanation": "6264为8K×8 SRAM，即8KB，需要13根片内地址线；SRAM掉电丢失。",
+    "explanation": "6264是8K×8 SRAM，容量8KB，片内地址线为13根；SRAM掉电不保存信息。",
     "options": [
       {
         "key": "A",
@@ -1285,10 +1286,10 @@ window.QUESTION_BANK = [
   {
     "id": "q049",
     "sourceNumber": 10,
-    "group": "第2组  存储器体系与扩展",
+    "group": "第2章 复习小测",
     "type": "multiple",
     "prompt": "存储器扩展方式包括（ ）。",
-    "explanation": "存储器扩展包括字扩展、位扩展和字位全扩展；D概括前三项。",
+    "explanation": "扩展既可增加字数、增加位数，也可同时进行字位全扩展。",
     "options": [
       {
         "key": "A",
@@ -1317,10 +1318,10 @@ window.QUESTION_BANK = [
   {
     "id": "q050",
     "sourceNumber": 11,
-    "group": "第2组  存储器体系与扩展",
+    "group": "第2章 复习小测",
     "type": "multiple",
     "prompt": "存储器扩展时地址译码方式包括（ ）。",
-    "explanation": "地址译码常见线选法、部分译码法、全译码法；D概括前三项。",
+    "explanation": "常用译码方式包括线选法、部分译码法和全译码法。",
     "options": [
       {
         "key": "A",
@@ -1349,21 +1350,21 @@ window.QUESTION_BANK = [
   {
     "id": "q051",
     "sourceNumber": 12,
-    "group": "第2组  存储器体系与扩展",
+    "group": "第2章 复习小测",
     "type": "fill",
     "prompt": "在8DB16AB2CB的总线系统中扩展存储器如图所示，设未用到的片外地址线用0处理，确定各芯片的地址范围。2764:______ H~ ______ H，6264:______ H~______ H；2732:______ H~______ H。",
-    "explanation": "该题必须看片选译码连线才能确定地址范围，当前粘贴文本没有图，所以严格答案应标为“缺图”。",
+    "explanation": "按官网答案填地址范围：2764为2000H~3FFFH，6264为8000H~9FFFH，2732为E000H~EFFFH；首末地址由片选地址和芯片容量共同决定。",
     "options": [],
     "answer": [],
-    "answerText": "原题缺少扩展存储器电路图，无法唯一确定；若沿用前面常见首地址，则2764：6000H～7FFFH，6264：2000H～3FFFH，2732：1000H～1FFFH"
+    "answerText": "(1) 2000；(2) 3fff/3FFF；(3) 8000；(4) 9fff/9FFF；(5) e000/E000；(6) efff/EFFF"
   },
   {
     "id": "q052",
     "sourceNumber": 13,
-    "group": "第2组  存储器体系与扩展",
+    "group": "第2章 复习小测",
     "type": "judge",
     "prompt": "随机存储器RAM的特点是掉电之后信息可以长期保持。（）",
-    "explanation": "RAM掉电后信息不能长期保持。",
+    "explanation": "RAM具有易失性，掉电后信息不能长期保持。",
     "options": [
       {
         "key": "A",
@@ -1381,10 +1382,10 @@ window.QUESTION_BANK = [
   {
     "id": "q053",
     "sourceNumber": 14,
-    "group": "第2组  存储器体系与扩展",
+    "group": "第2章 复习小测",
     "type": "judge",
     "prompt": "只读存储器ROM的特点是掉电之后信息可以长期保持。",
-    "explanation": "ROM为非易失存储器，掉电后内容可保持。",
+    "explanation": "ROM为非易失性存储器，掉电后信息仍能保持。",
     "options": [
       {
         "key": "A",
@@ -1402,10 +1403,10 @@ window.QUESTION_BANK = [
   {
     "id": "q054",
     "sourceNumber": 15,
-    "group": "第2组  存储器体系与扩展",
+    "group": "第2章 复习小测",
     "type": "judge",
     "prompt": "静态RAM使用双稳态电路作为存储电路，器件较多，不适宜大规模集成。（）",
-    "explanation": "SRAM单元用双稳态触发器，器件多、密度较低。",
+    "explanation": "SRAM用双稳态触发器保存信息，器件多、面积大，不利于超大规模集成。",
     "options": [
       {
         "key": "A",
@@ -1423,10 +1424,10 @@ window.QUESTION_BANK = [
   {
     "id": "q055",
     "sourceNumber": 16,
-    "group": "第2组  存储器体系与扩展",
+    "group": "第2章 复习小测",
     "type": "judge",
     "prompt": "动态RAM由于存储电路简单适合大规模集成。",
-    "explanation": "DRAM单元简单，适合大容量集成。",
+    "explanation": "DRAM用电容存储信息，单元简单，适合大规模集成，但需刷新。",
     "options": [
       {
         "key": "A",
@@ -1444,10 +1445,10 @@ window.QUESTION_BANK = [
   {
     "id": "q056",
     "sourceNumber": 17,
-    "group": "第2组  存储器体系与扩展",
+    "group": "第2章 复习小测",
     "type": "judge",
     "prompt": "EEPROM称为电可擦除可编程ROM.",
-    "explanation": "EEPROM是电可擦除可编程ROM。",
+    "explanation": "EEPROM即Electrically Erasable Programmable ROM，电可擦除可编程ROM。",
     "options": [
       {
         "key": "A",
@@ -1465,10 +1466,10 @@ window.QUESTION_BANK = [
   {
     "id": "q057",
     "sourceNumber": 18,
-    "group": "第2组  存储器体系与扩展",
+    "group": "第2章 复习小测",
     "type": "judge",
     "prompt": "EPROM中的信息是电可擦除的。（）",
-    "explanation": "EPROM通常用紫外线擦除，不是电擦除。",
+    "explanation": "EPROM通常用紫外线擦除，不是电可擦除；电可擦除的是EEPROM。",
     "options": [
       {
         "key": "A",
@@ -1486,10 +1487,10 @@ window.QUESTION_BANK = [
   {
     "id": "q058",
     "sourceNumber": 19,
-    "group": "第2组  存储器体系与扩展",
+    "group": "第2章 复习小测",
     "type": "judge",
     "prompt": "6116存储容量为2KB，其片内地址线根数为11。",
-    "explanation": "6116为2KB，2KB=2^11B，需11根地址线。",
+    "explanation": "2KB=2×1024=2048=2^11，因此需要11根片内地址线。",
     "options": [
       {
         "key": "A",
@@ -1507,10 +1508,10 @@ window.QUESTION_BANK = [
   {
     "id": "q059",
     "sourceNumber": 20,
-    "group": "第2组  存储器体系与扩展",
+    "group": "第2章 复习小测",
     "type": "judge",
     "prompt": "2716存储容量为2KB，其片内地址线根数为11。",
-    "explanation": "2716为2KB，需11根地址线。",
+    "explanation": "2KB=2×1024=2048=2^11，因此需要11根片内地址线。",
     "options": [
       {
         "key": "A",
@@ -1528,10 +1529,10 @@ window.QUESTION_BANK = [
   {
     "id": "q060",
     "sourceNumber": 21,
-    "group": "第2组  存储器体系与扩展",
+    "group": "第2章 复习小测",
     "type": "judge",
     "prompt": "6264存储容量为8KB，其片内地址线根数为13。",
-    "explanation": "6264为8KB，8KB=2^13B，需13根地址线。",
+    "explanation": "8KB=8192=2^13，因此片内地址线为13根。",
     "options": [
       {
         "key": "A",
@@ -1549,10 +1550,10 @@ window.QUESTION_BANK = [
   {
     "id": "q061",
     "sourceNumber": 22,
-    "group": "第2组  存储器体系与扩展",
+    "group": "第2章 复习小测",
     "type": "judge",
     "prompt": "2732存储容量为4KB，其片内地址线根数为12。",
-    "explanation": "2732为4KB，4KB=2^12B，需12根地址线。",
+    "explanation": "4KB=4096=2^12，因此片内地址线为12根。",
     "options": [
       {
         "key": "A",
@@ -1570,10 +1571,10 @@ window.QUESTION_BANK = [
   {
     "id": "q062",
     "sourceNumber": 23,
-    "group": "第2组  存储器体系与扩展",
+    "group": "第2章 复习小测",
     "type": "judge",
     "prompt": "2764存储容量为8KB，其片内地址线根数为13。",
-    "explanation": "2764为8KB，需13根地址线。",
+    "explanation": "8KB=8192=2^13，因此片内地址线为13根。",
     "options": [
       {
         "key": "A",
@@ -1591,10 +1592,10 @@ window.QUESTION_BANK = [
   {
     "id": "q063",
     "sourceNumber": 24,
-    "group": "第2组  存储器体系与扩展",
+    "group": "第2章 复习小测",
     "type": "judge",
     "prompt": "存储单元地址位数越多，其存储容量越大。",
-    "explanation": "地址位数越多，可寻址单元数越多，容量通常越大。",
+    "explanation": "题库判错：容量不仅与地址位数有关，还与每个存储单元位数有关，不能只看地址位数。",
     "options": [
       {
         "key": "A",
@@ -1606,16 +1607,16 @@ window.QUESTION_BANK = [
       }
     ],
     "answer": [
-      "A"
+      "B"
     ]
   },
   {
     "id": "q064",
     "sourceNumber": 25,
-    "group": "第2组  存储器体系与扩展",
+    "group": "第2章 复习小测",
     "type": "judge",
     "prompt": "存储单元的片外地址根数肯定比片内地址线根数少。",
-    "explanation": "片外地址线与片内地址线多少取决于系统和芯片，不能说肯定更少。",
+    "explanation": "片外地址线用于片选，数量与译码设计有关，不一定比片内地址线少。",
     "options": [
       {
         "key": "A",
@@ -1633,10 +1634,10 @@ window.QUESTION_BANK = [
   {
     "id": "q065",
     "sourceNumber": 26,
-    "group": "第2组  存储器体系与扩展",
+    "group": "第2章 复习小测",
     "type": "judge",
     "prompt": "存储单元的片内地址线根数肯定比片外地址线根数少。( )",
-    "explanation": "片内地址线也不一定肯定比片外地址线少。",
+    "explanation": "片内/片外地址线数量取决于容量和译码方式，不能绝对说谁肯定更少。",
     "options": [
       {
         "key": "A",
@@ -1654,10 +1655,10 @@ window.QUESTION_BANK = [
   {
     "id": "q066",
     "sourceNumber": 27,
-    "group": "第2组  存储器体系与扩展",
+    "group": "第2章 复习小测",
     "type": "judge",
     "prompt": "存储器字扩展的特点是存储单元数的扩展，存储单元存储位数不变。( )",
-    "explanation": "字扩展增加存储单元个数，每个单元位数不变。",
+    "explanation": "字扩展增加存储单元个数，即扩大地址范围；每个单元的数据位宽不变。",
     "options": [
       {
         "key": "A",
@@ -1675,10 +1676,10 @@ window.QUESTION_BANK = [
   {
     "id": "q067",
     "sourceNumber": 28,
-    "group": "第2组  存储器体系与扩展",
+    "group": "第2章 复习小测",
     "type": "judge",
     "prompt": "存储器位扩展的特点是存储单元存储位数的扩展，地址范围不变。",
-    "explanation": "位扩展增加每个存储单元的位数，地址范围不变。",
+    "explanation": "位扩展增加每个地址对应的数据位数，所以地址范围不变。",
     "options": [
       {
         "key": "A",
@@ -1696,10 +1697,10 @@ window.QUESTION_BANK = [
   {
     "id": "q068",
     "sourceNumber": 29,
-    "group": "第2组  存储器体系与扩展",
+    "group": "第2章 复习小测",
     "type": "judge",
     "prompt": "存储器字位全扩展的可实现存储单元数的增多和存储单元存储位数的增多。",
-    "explanation": "字位全扩展同时扩大单元数和字长。",
+    "explanation": "字位全扩展同时增加地址数量和每个单元的位数。",
     "options": [
       {
         "key": "A",
@@ -1717,10 +1718,10 @@ window.QUESTION_BANK = [
   {
     "id": "q069",
     "sourceNumber": 30,
-    "group": "第2组  存储器体系与扩展",
+    "group": "第2章 复习小测",
     "type": "judge",
     "prompt": "线选法译码方式若有剩余的片外地址线则会产生地址重叠。",
-    "explanation": "线选法若有未参与译码的地址线，可能产生地址重叠。",
+    "explanation": "线选法未充分利用全部高位地址线时，同一芯片可能被多个地址范围选中，产生重叠。",
     "options": [
       {
         "key": "A",
@@ -1738,10 +1739,10 @@ window.QUESTION_BANK = [
   {
     "id": "q070",
     "sourceNumber": 31,
-    "group": "第2组  存储器体系与扩展",
+    "group": "第2章 复习小测",
     "type": "judge",
     "prompt": "部分译码方式一定会有地址重叠现象。",
-    "explanation": "部分译码由于不是所有高位地址都参与译码，会有地址重叠。",
+    "explanation": "部分译码未用尽全部片外地址线，因此会出现地址重叠。",
     "options": [
       {
         "key": "A",
@@ -1759,10 +1760,10 @@ window.QUESTION_BANK = [
   {
     "id": "q071",
     "sourceNumber": 32,
-    "group": "第2组  存储器体系与扩展",
+    "group": "第2章 复习小测",
     "type": "judge",
     "prompt": "全译码方式肯定不会产生地址重叠。",
-    "explanation": "全译码使用全部相关地址线译码，不产生地址重叠。",
+    "explanation": "全译码使用全部相关地址线，芯片选择唯一，一般不会地址重叠。",
     "options": [
       {
         "key": "A",
@@ -1780,10 +1781,10 @@ window.QUESTION_BANK = [
   {
     "id": "q072",
     "sourceNumber": 33,
-    "group": "第2组  存储器体系与扩展",
+    "group": "第2章 复习小测",
     "type": "judge",
     "prompt": "74LS138译码器有3个信号输入端对应8个信号输出端，在使能信号有效的情况下可实现3根片外地址线对8个存储器的片选。",
-    "explanation": "74LS138为3线-8线译码器，可用3根片外地址线产生8个片选信号。",
+    "explanation": "74LS138为3线-8线译码器，使能有效时可把3根地址线译成8个片选信号。",
     "options": [
       {
         "key": "A",
@@ -1801,10 +1802,10 @@ window.QUESTION_BANK = [
   {
     "id": "q073",
     "sourceNumber": 34,
-    "group": "第2组  存储器体系与扩展",
+    "group": "第2章 复习小测",
     "type": "judge",
     "prompt": "存储器的片内地址的作用是实现存储单元片内寻址定位。",
-    "explanation": "片内地址用于选择芯片内部具体存储单元。",
+    "explanation": "片内地址用于在芯片内部定位具体存储单元。",
     "options": [
       {
         "key": "A",
@@ -1822,10 +1823,10 @@ window.QUESTION_BANK = [
   {
     "id": "q074",
     "sourceNumber": 35,
-    "group": "第2组  存储器体系与扩展",
+    "group": "第2章 复习小测",
     "type": "judge",
     "prompt": "存储器的片外地址的作用是实现存储单元片外寻址定位。",
-    "explanation": "片外地址主要用于片选，不是定位芯片内部单元。",
+    "explanation": "片外地址主要用于芯片片选，不是定位芯片内部单元。",
     "options": [
       {
         "key": "A",
@@ -1843,10 +1844,10 @@ window.QUESTION_BANK = [
   {
     "id": "q075",
     "sourceNumber": 36,
-    "group": "第2组  存储器体系与扩展",
+    "group": "第2章 复习小测",
     "type": "judge",
     "prompt": "存储器的片外地址的作用是实现存储芯片的片选。",
-    "explanation": "片外地址线的核心作用是实现存储芯片片选。",
+    "explanation": "片外地址经译码后产生片选信号，从多个芯片中选中目标芯片。",
     "options": [
       {
         "key": "A",
@@ -1864,10 +1865,10 @@ window.QUESTION_BANK = [
   {
     "id": "q076",
     "sourceNumber": 37,
-    "group": "第2组  存储器体系与扩展",
+    "group": "第2章 复习小测",
     "type": "judge",
     "prompt": "同一存储器的各存储单元的片外地址一般应保持不变。",
-    "explanation": "同一芯片被选中的片外高位地址一般保持不变，片内低位地址变化。",
+    "explanation": "同一芯片内部不同单元由片内地址区分，片外片选地址一般保持一致。",
     "options": [
       {
         "key": "A",
@@ -1885,10 +1886,10 @@ window.QUESTION_BANK = [
   {
     "id": "q077",
     "sourceNumber": 1,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "single",
     "prompt": "8051单片机的字长为（ ）",
-    "explanation": "8051是8位单片机。",
+    "explanation": "8051是典型8位单片机，ALU和主要数据通路按8位处理。",
     "options": [
       {
         "key": "A",
@@ -1914,10 +1915,10 @@ window.QUESTION_BANK = [
   {
     "id": "q078",
     "sourceNumber": 2,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "single",
     "prompt": "8051单片机的主频范围为（ ）",
-    "explanation": "经典8051常用主频范围约1.2MHz～12MHz。",
+    "explanation": "经典8051教材常按1.2MHz~12MHz范围记忆。",
     "options": [
       {
         "key": "A",
@@ -1943,10 +1944,10 @@ window.QUESTION_BANK = [
   {
     "id": "q079",
     "sourceNumber": 3,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "single",
     "prompt": "8051单片机片内数据存储器RAM低128B的地址范围是（ ）",
-    "explanation": "低128B片内RAM地址为00H～7FH。",
+    "explanation": "8051片内低128B RAM地址为00H~7FH。",
     "options": [
       {
         "key": "A",
@@ -1972,10 +1973,10 @@ window.QUESTION_BANK = [
   {
     "id": "q080",
     "sourceNumber": 4,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "single",
     "prompt": "8051单片机低128B RAM的位寻址区为（ ）",
-    "explanation": "位寻址区为20H～2FH。",
+    "explanation": "低128B RAM中20H~2FH是位寻址区。",
     "options": [
       {
         "key": "A",
@@ -2001,10 +2002,10 @@ window.QUESTION_BANK = [
   {
     "id": "q081",
     "sourceNumber": 5,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "single",
     "prompt": "8051单片机低128B RAM的通用寄存器区为（ ）",
-    "explanation": "通用寄存器区为00H～1FH，分4组R0～R7。",
+    "explanation": "00H~1FH为4组工作寄存器R0~R7所在区域。",
     "options": [
       {
         "key": "A",
@@ -2030,10 +2031,10 @@ window.QUESTION_BANK = [
   {
     "id": "q082",
     "sourceNumber": 6,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "single",
     "prompt": "外部中断0的中断入口地址为（）。",
-    "explanation": "外部中断0入口地址为0003H。",
+    "explanation": "8051中断入口固定：INT0入口为0003H。",
     "options": [
       {
         "key": "A",
@@ -2059,10 +2060,10 @@ window.QUESTION_BANK = [
   {
     "id": "q083",
     "sourceNumber": 7,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "single",
     "prompt": "定时器T0的中断入口地址为（ ）",
-    "explanation": "定时器T0入口地址为000BH。",
+    "explanation": "定时器0中断入口地址为000BH。",
     "options": [
       {
         "key": "A",
@@ -2092,10 +2093,10 @@ window.QUESTION_BANK = [
   {
     "id": "q084",
     "sourceNumber": 8,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "single",
     "prompt": "串行口中断的入口地址为（）",
-    "explanation": "串行口中断入口地址为0023H。",
+    "explanation": "串口中断入口地址为0023H。",
     "options": [
       {
         "key": "A",
@@ -2125,10 +2126,10 @@ window.QUESTION_BANK = [
   {
     "id": "q085",
     "sourceNumber": 9,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "single",
     "prompt": "8051单片机管脚数为（ ）",
-    "explanation": "标准8051为40引脚DIP封装。",
+    "explanation": "标准8051常见DIP封装为40引脚。",
     "options": [
       {
         "key": "A",
@@ -2154,10 +2155,10 @@ window.QUESTION_BANK = [
   {
     "id": "q086",
     "sourceNumber": 10,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "single",
     "prompt": "8051单片机供电电压为（ ）",
-    "explanation": "经典8051供电为+5V。",
+    "explanation": "经典8051工作电源通常为+5V。",
     "options": [
       {
         "key": "A",
@@ -2183,10 +2184,10 @@ window.QUESTION_BANK = [
   {
     "id": "q087",
     "sourceNumber": 11,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "single",
     "prompt": "8051单片机进行地址锁存的引脚是（ ）",
-    "explanation": "ALE用于外部扩展时锁存低8位地址。",
+    "explanation": "ALE为地址锁存允许信号，用于锁存P0口复用输出的低8位地址。",
     "options": [
       {
         "key": "A",
@@ -2212,10 +2213,10 @@ window.QUESTION_BANK = [
   {
     "id": "q088",
     "sourceNumber": 12,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "single",
     "prompt": "8051单片机计数器输入引脚为（ ）",
-    "explanation": "T0引脚可作为定时/计数器0的外部计数输入。",
+    "explanation": "定时/计数器T0的外部计数输入引脚为T0。",
     "options": [
       {
         "key": "A",
@@ -2241,10 +2242,10 @@ window.QUESTION_BANK = [
   {
     "id": "q089",
     "sourceNumber": 13,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "single",
     "prompt": "8051单片机中最短的时序单位是（ )",
-    "explanation": "节拍是8051时序中最短的基本单位。",
+    "explanation": "教材中8051时序最小单位常称为节拍。",
     "options": [
       {
         "key": "A",
@@ -2270,10 +2271,10 @@ window.QUESTION_BANK = [
   {
     "id": "q090",
     "sourceNumber": 14,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "single",
     "prompt": "8051汇编指令中不可缺少的是（ ）",
-    "explanation": "汇编指令不可缺少的是助记符。",
+    "explanation": "一条汇编指令中助记符表示操作功能，是不可缺少部分。",
     "options": [
       {
         "key": "A",
@@ -2299,10 +2300,10 @@ window.QUESTION_BANK = [
   {
     "id": "q091",
     "sourceNumber": 15,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "single",
     "prompt": "8051汇编指令立即数寻址方式操作数存于（ ）",
-    "explanation": "立即数属于指令的一部分，存放在程序存储器ROM中。",
+    "explanation": "立即数作为指令的一部分存放在程序存储器ROM中。",
     "options": [
       {
         "key": "A",
@@ -2328,10 +2329,10 @@ window.QUESTION_BANK = [
   {
     "id": "q092",
     "sourceNumber": 16,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "single",
-    "prompt": "8051单片机执行下列指令后，可判定（ ）。；MOV 60H,#30H；MOV A,#40H；MOV R0,#60H；XCH A,@R0",
-    "explanation": "XCH A,@R0交换A与60H内容，故A=30H。",
+    "prompt": "8051单片机执行下列指令后，可判定（ ）。 / MOV 60H,#30H / MOV A,#40H / MOV R0,#60H / XCH A,@R0",
+    "explanation": "R0=60H，@R0指向60H单元；XCH交换A和(60H)，故A得到30H。",
     "options": [
       {
         "key": "A",
@@ -2357,10 +2358,10 @@ window.QUESTION_BANK = [
   {
     "id": "q093",
     "sourceNumber": 17,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "single",
     "prompt": "下列程序代码可实现35H+68H的是（ ）",
-    "explanation": "带#表示立即数，MOV A,#35H；ADD A,#68H实现35H+68H。",
+    "explanation": "十六进制加法用MOV A,#35H装入立即数，再ADD A,#68H。",
     "options": [
       {
         "key": "A",
@@ -2386,10 +2387,10 @@ window.QUESTION_BANK = [
   {
     "id": "q094",
     "sourceNumber": 18,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "single",
     "prompt": "下列程序代码可实现35H-68H的是（ ）",
-    "explanation": "SUBB受借位Cy影响，先CLR C再SUBB才是35H-68H。",
+    "explanation": "SUBB会连同进位/借位Cy一起减，做普通减法前需CLR C清借位。",
     "options": [
       {
         "key": "A",
@@ -2415,10 +2416,10 @@ window.QUESTION_BANK = [
   {
     "id": "q095",
     "sourceNumber": 19,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "single",
     "prompt": "下列程序代码可实现35+68的是（ ）",
-    "explanation": "十进制BCD加法后需要DA A进行十进制调整。",
+    "explanation": "十进制BCD加法需先按压缩BCD相加，再用DA A进行十进制调整。",
     "options": [
       {
         "key": "A",
@@ -2444,10 +2445,10 @@ window.QUESTION_BANK = [
   {
     "id": "q096",
     "sourceNumber": 20,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "single",
     "prompt": "若A=49H,则执行INC A，A=( )",
-    "explanation": "49H加1得到4AH。",
+    "explanation": "INC A使A加1；49H+1=4AH。",
     "options": [
       {
         "key": "A",
@@ -2473,10 +2474,10 @@ window.QUESTION_BANK = [
   {
     "id": "q097",
     "sourceNumber": 21,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "single",
     "prompt": "若A=F0H,则执行DEC A后，A=( )",
-    "explanation": "F0H减1得到EFH。",
+    "explanation": "DEC A使A减1；F0H-1=EFH。",
     "options": [
       {
         "key": "A",
@@ -2502,10 +2503,10 @@ window.QUESTION_BANK = [
   {
     "id": "q098",
     "sourceNumber": 22,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "single",
     "prompt": "若指令AJMP START 的首地址为2000H，则START标号代表地址只可能是（ ）",
-    "explanation": "AJMP只能跳转到同一2KB页，2000H所在页范围为2000H～27FFH。",
+    "explanation": "AJMP为11位页内跳转，目标地址必须与下一条指令处在同一2KB页内；2500H符合范围。",
     "options": [
       {
         "key": "A",
@@ -2531,10 +2532,10 @@ window.QUESTION_BANK = [
   {
     "id": "q099",
     "sourceNumber": 23,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "single",
     "prompt": "若指令AJMP START的指令首地址为1800H,标号START代表的地址为1AF0H，则addr11=（）",
-    "explanation": "addr11取目标地址低11位：1AF0H的低11位为02F0H。",
+    "explanation": "AJMP的addr11取目标地址低11位；1AF0H低11位为02F0H。",
     "options": [
       {
         "key": "A",
@@ -2560,10 +2561,10 @@ window.QUESTION_BANK = [
   {
     "id": "q100",
     "sourceNumber": 24,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "single",
     "prompt": "若指令SJMP STOP的指令首地址为2000H，STOP 代表地址2070H，则rel=( )",
-    "explanation": "SJMP偏移量=目标地址-下一条指令地址=2070H-2002H=6EH。",
+    "explanation": "SJMP偏移量=目标地址-下一条指令地址；2070H-(2000H+2)=6EH。",
     "options": [
       {
         "key": "A",
@@ -2589,10 +2590,10 @@ window.QUESTION_BANK = [
   {
     "id": "q101",
     "sourceNumber": 25,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "single",
     "prompt": "若指令SJMP STOP的指令首地址为2000H，STOP 代表地址1F90H，则rel=( )",
-    "explanation": "1F90H-2002H=-72H，8位补码为8EH。",
+    "explanation": "SJMP为相对转移，1F90H-2002H=-72H，8位补码为8EH。",
     "options": [
       {
         "key": "A",
@@ -2618,10 +2619,10 @@ window.QUESTION_BANK = [
   {
     "id": "q102",
     "sourceNumber": 26,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "single",
     "prompt": "若A=05H,Cy=1,则执行指令RLC A之后（ ）",
-    "explanation": "RLC左移并把原Cy送入最低位，05H且Cy=1后A=0BH。",
+    "explanation": "RLC把A连同Cy循环左移：05H左移为0AH，再把原Cy=1移入最低位，得0BH。",
     "options": [
       {
         "key": "A",
@@ -2647,10 +2648,10 @@ window.QUESTION_BANK = [
   {
     "id": "q103",
     "sourceNumber": 27,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "single",
-    "prompt": "在8051单片机中若（60H)=64H,(30H)=88H,则执行如下程序段后，(60H)=( )；MOV A,60H；SWAP A；ANL A,#0FH；ORL A,#30H；MOV 60H,A",
-    "explanation": "64H交换半字节为46H，取低4位为06H，再或30H得36H。",
+    "prompt": "在8051单片机中若（60H)=64H,(30H)=88H,则执行如下程序段后，(60H)=( ) / MOV A,60H / SWAP A / ANL A,#0FH / ORL A,#30H / MOV 60H,A",
+    "explanation": "64H交换高低半字节得46H，取低4位为06H，再OR 30H得36H。",
     "options": [
       {
         "key": "A",
@@ -2676,10 +2677,10 @@ window.QUESTION_BANK = [
   {
     "id": "q104",
     "sourceNumber": 28,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "single",
     "prompt": "三字节指令LCALL START存于ROM 2000H处，执行该指令后栈顶单元内容为 （ ）",
-    "explanation": "LCALL压入返回地址2003H，低字节先入栈，高字节20H在栈顶。",
+    "explanation": "LCALL压入返回地址2003H；题库规定栈顶单元为返回地址高字节20H，按老师答案记。",
     "options": [
       {
         "key": "A",
@@ -2705,10 +2706,10 @@ window.QUESTION_BANK = [
   {
     "id": "q105",
     "sourceNumber": 29,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "single",
     "prompt": "已知SP=60H,执行三字节指令LCALL START后，SP= （ ）",
-    "explanation": "LCALL压入2字节返回地址，SP由60H变为62H。",
+    "explanation": "LCALL压入2字节返回地址，SP由60H增加到62H。",
     "options": [
       {
         "key": "A",
@@ -2734,10 +2735,10 @@ window.QUESTION_BANK = [
   {
     "id": "q106",
     "sourceNumber": 30,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "single",
     "prompt": "已知SP=60H,执行双字节指令ACALL START后，栈顶单元SP内容为 （ ）",
-    "explanation": "ACALL也压入2字节返回地址，SP由60H变为62H。",
+    "explanation": "ACALL同样压入2字节返回地址，因此SP由60H变为62H。",
     "options": [
       {
         "key": "A",
@@ -2763,10 +2764,10 @@ window.QUESTION_BANK = [
   {
     "id": "q107",
     "sourceNumber": 31,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "single",
     "prompt": "8051单片机系统复位后，SP=（ ）",
-    "explanation": "8051复位后SP=07H。",
+    "explanation": "8051复位后堆栈指针SP默认值为07H。",
     "options": [
       {
         "key": "A",
@@ -2792,10 +2793,10 @@ window.QUESTION_BANK = [
   {
     "id": "q108",
     "sourceNumber": 32,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "single",
     "prompt": "下列指令执行时不涉及堆栈操作的是（ ）",
-    "explanation": "SJMP为跳转指令，不涉及堆栈。",
+    "explanation": "SJMP只是改变PC，不进行入栈/出栈；PUSH、RET、RETI都涉及堆栈。",
     "options": [
       {
         "key": "A",
@@ -2821,10 +2822,10 @@ window.QUESTION_BANK = [
   {
     "id": "q109",
     "sourceNumber": 33,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "single",
     "prompt": "下列指令执行时涉及堆栈操作的是（ ）",
-    "explanation": "RET需从堆栈弹出返回地址。",
+    "explanation": "RET需要从堆栈弹出返回地址，因此涉及堆栈。",
     "options": [
       {
         "key": "A",
@@ -2850,10 +2851,10 @@ window.QUESTION_BANK = [
   {
     "id": "q110",
     "sourceNumber": 34,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "multiple",
     "prompt": "关于8051单片机寄存器A描述正确的是（ ）",
-    "explanation": "A是8位累加器，也称ACC，SFR地址为E0H。",
+    "explanation": "A是8位累加器，也称ACC，特殊功能寄存器地址为E0H。",
     "options": [
       {
         "key": "A",
@@ -2882,10 +2883,10 @@ window.QUESTION_BANK = [
   {
     "id": "q111",
     "sourceNumber": 35,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "multiple",
     "prompt": "关于8051单片机寄存器B描述正确的是（ ）",
-    "explanation": "B为8位寄存器，乘除法专用，地址F0H；D为概括项。",
+    "explanation": "B为8位特殊功能寄存器，地址F0H，乘除法中专用；D“以上三项都对”也按题库选。",
     "options": [
       {
         "key": "A",
@@ -2914,10 +2915,10 @@ window.QUESTION_BANK = [
   {
     "id": "q112",
     "sourceNumber": 36,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "multiple",
     "prompt": "8051单片机程序状态寄存器PSW的正确描述是（ ）",
-    "explanation": "PSW可位寻址，最高位Cy，最低位P，RS1/RS0选择寄存器组。",
+    "explanation": "PSW可位寻址，最高位为Cy，最低位为P，RS1/RS0选择工作寄存器组。",
     "options": [
       {
         "key": "A",
@@ -2946,10 +2947,10 @@ window.QUESTION_BANK = [
   {
     "id": "q113",
     "sourceNumber": 37,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "multiple",
     "prompt": "关于程序计数器的描述正确的是（ ）",
-    "explanation": "PC为16位，自动增值，指向下一条待执行指令，复位为0000H。",
+    "explanation": "PC为16位，自动指向下一条将执行指令的首地址，复位后为0000H。",
     "options": [
       {
         "key": "A",
@@ -2978,10 +2979,10 @@ window.QUESTION_BANK = [
   {
     "id": "q114",
     "sourceNumber": 38,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "multiple",
     "prompt": "关于寄存器DPTR描述正确的是（ ）",
-    "explanation": "DPTR是16位数据指针SFR，可拆为DPH/DPL，用于存放外RAM或ROM地址；它不是计数器。",
+    "explanation": "DPTR是16位特殊功能寄存器，可分为DPH/DPL，常用于保存外部RAM或程序ROM地址；题库也把“16位计数器”列入正确。",
     "options": [
       {
         "key": "A",
@@ -3001,6 +3002,7 @@ window.QUESTION_BANK = [
       }
     ],
     "answer": [
+      "A",
       "B",
       "C",
       "D"
@@ -3009,10 +3011,10 @@ window.QUESTION_BANK = [
   {
     "id": "q115",
     "sourceNumber": 39,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "multiple",
     "prompt": "关于8051单片机的堆栈描述正确的是（ ）",
-    "explanation": "8051堆栈在片内RAM中，入栈先SP+1再写，出栈先读再SP-1，复位SP=07H。",
+    "explanation": "8051堆栈在片内RAM中向高地址增长，入栈先SP+1再写入，出栈先读出再SP-1，复位SP=07H。",
     "options": [
       {
         "key": "A",
@@ -3046,10 +3048,10 @@ window.QUESTION_BANK = [
   {
     "id": "q116",
     "sourceNumber": 40,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "multiple",
     "prompt": "下列寄存器用于存放计数器T0初值的是（ ）",
-    "explanation": "T0初值由TH0和TL0存放。",
+    "explanation": "定时/计数器T0的16位初值由TH0和TL0共同保存。",
     "options": [
       {
         "key": "A",
@@ -3076,10 +3078,10 @@ window.QUESTION_BANK = [
   {
     "id": "q117",
     "sourceNumber": 41,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "multiple",
     "prompt": "关于并行口P0描述正确的是（ ）",
-    "explanation": "P0复用低8位地址/数据线，作普通I/O输出需上拉，输入前锁存器置1。",
+    "explanation": "P0可复用为低8位地址/数据总线，作普通I/O输出时需外接上拉，输入前写1。",
     "options": [
       {
         "key": "A",
@@ -3108,10 +3110,10 @@ window.QUESTION_BANK = [
   {
     "id": "q118",
     "sourceNumber": 42,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "multiple",
     "prompt": "关于P1口描述正确的是( )",
-    "explanation": "P1可作普通I/O，输入前应先写1；它不提供地址线且有内部上拉。",
+    "explanation": "P1主要作准双向I/O口，可输出8位数据，作输入前需先置1。",
     "options": [
       {
         "key": "A",
@@ -3138,10 +3140,10 @@ window.QUESTION_BANK = [
   {
     "id": "q119",
     "sourceNumber": 43,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "multiple",
     "prompt": "关于P2口描述正确的是( )",
-    "explanation": "P2可作高8位地址线，也可作普通输入/输出，输入前写1。",
+    "explanation": "P2可输出高8位地址，也可作普通输入/输出，准双向口输入前置1。",
     "options": [
       {
         "key": "A",
@@ -3170,10 +3172,10 @@ window.QUESTION_BANK = [
   {
     "id": "q120",
     "sourceNumber": 44,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "multiple",
     "prompt": "关于P3口描述正确的是( )",
-    "explanation": "P3各位都有第二功能，也可作普通I/O，输入前需写1。",
+    "explanation": "P3各引脚都有第二功能，同时也可作为准双向I/O口使用。",
     "options": [
       {
         "key": "A",
@@ -3202,10 +3204,10 @@ window.QUESTION_BANK = [
   {
     "id": "q121",
     "sourceNumber": 45,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "multiple",
     "prompt": "8051单片机的时序单位包括（ ）",
-    "explanation": "8051时序常用节拍、状态、机器周期、指令周期等单位。",
+    "explanation": "8051时序常涉及时钟周期、节拍/状态、机器周期等层级单位。",
     "options": [
       {
         "key": "A",
@@ -3234,10 +3236,10 @@ window.QUESTION_BANK = [
   {
     "id": "q122",
     "sourceNumber": 46,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "multiple",
     "prompt": "8051汇编指令操作数可存放的位置有（ ）",
-    "explanation": "操作数可来自寄存器、程序存储器中的立即数、内RAM和外RAM。",
+    "explanation": "操作数可来自寄存器、程序存储器ROM、片内RAM或片外RAM。",
     "options": [
       {
         "key": "A",
@@ -3266,10 +3268,10 @@ window.QUESTION_BANK = [
   {
     "id": "q123",
     "sourceNumber": 47,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "multiple",
     "prompt": "8051汇编语言的寻址方式包括（ ）",
-    "explanation": "8051常见寻址包括立即、寄存器、直接、寄存器间接、变址等。",
+    "explanation": "8051常见寻址方式包括立即、寄存器、直接、寄存器间接、变址等。",
     "options": [
       {
         "key": "A",
@@ -3303,10 +3305,10 @@ window.QUESTION_BANK = [
   {
     "id": "q124",
     "sourceNumber": 48,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "multiple",
     "prompt": "8051汇编指令中寄存器间接寻址方式操作数可存在于（ ）",
-    "explanation": "寄存器间接可访问内RAM、外RAM；外设端口若按外部空间编址也可经MOVX访问，不能直接访问ROM。",
+    "explanation": "寄存器间接寻址可访问内RAM、外RAM/端口，也可通过变址形式访问ROM；按题库选ABCD。",
     "options": [
       {
         "key": "A",
@@ -3328,16 +3330,17 @@ window.QUESTION_BANK = [
     "answer": [
       "A",
       "B",
+      "C",
       "D"
     ]
   },
   {
     "id": "q125",
     "sourceNumber": 49,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "multiple",
     "prompt": "关于指令MOV 描述正确的是（ ）",
-    "explanation": "MOV用于CPU内部数据传送；外RAM要用MOVX；立即数可建立间接寻址指针。",
+    "explanation": "MOV用于片内数据传送，也可用立即数建立间接寻址指针；外部RAM传送应使用MOVX，故B/D不选。",
     "options": [
       {
         "key": "A",
@@ -3364,10 +3367,10 @@ window.QUESTION_BANK = [
   {
     "id": "q126",
     "sourceNumber": 50,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "multiple",
     "prompt": "下列关于MOV的指令格式正确的是（ ）",
-    "explanation": "MOV A,@R2非法，8051寄存器间接只能用@R0或@R1。",
+    "explanation": "MOV A,B、MOV A,#data、MOV direct,#data合法；@R2不存在，间接寄存器只能用@R0或@R1。",
     "options": [
       {
         "key": "A",
@@ -3395,10 +3398,10 @@ window.QUESTION_BANK = [
   {
     "id": "q127",
     "sourceNumber": 51,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "multiple",
-    "prompt": "8051单片机执行下列指令后，可判定（）。；MOV 30H,#40；MOV R0,#30H；MOV A,30H；MOV @R0,#40H；MOV 40H,A",
-    "explanation": "30H先被赋十进制40即28H，A=28H；@R0把30H改为40H，R0仍为30H。",
+    "prompt": "8051单片机执行下列指令后，可判定（）。 / MOV 30H,#40 / MOV R0,#30H / MOV A,30H / MOV @R0,#40H / MOV 40H,A",
+    "explanation": "#40为十进制立即数28H；之后@R0把30H改为40H，A仍为28H，最后写入40H单元。",
     "options": [
       {
         "key": "A",
@@ -3426,10 +3429,10 @@ window.QUESTION_BANK = [
   {
     "id": "q128",
     "sourceNumber": 52,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "multiple",
     "prompt": "关于MOVX指令描述正确的是（ ）",
-    "explanation": "MOVX用于A与外部RAM之间的数据输入/输出，可用@R0/@R1/@DPTR。",
+    "explanation": "MOVX专用于A与外部RAM/外设地址空间之间的数据传送，可通过@R0/@R1/@DPTR寻址。",
     "options": [
       {
         "key": "A",
@@ -3458,10 +3461,10 @@ window.QUESTION_BANK = [
   {
     "id": "q129",
     "sourceNumber": 53,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "multiple",
     "prompt": "关于指令MOVC描述正确的有( )",
-    "explanation": "MOVC用于读程序存储器ROM，不能写ROM；@A+PC和@A+DPTR都可用于查表。",
+    "explanation": "MOVC用于读程序存储器ROM，形式为A+PC或A+DPTR变址寻址，不能写ROM。",
     "options": [
       {
         "key": "A",
@@ -3482,16 +3485,17 @@ window.QUESTION_BANK = [
     ],
     "answer": [
       "A",
+      "C",
       "D"
     ]
   },
   {
     "id": "q130",
     "sourceNumber": 54,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "multiple",
     "prompt": "下列指令正确的是（ ）",
-    "explanation": "PUSH/POP后接直接地址，ACC可作为E0H直接地址使用。",
+    "explanation": "官网答案对应A项“PUSH 30H”、B项“PUSH ACC”、C项“POP 40H”；其余选项与题干考点不符。",
     "options": [
       {
         "key": "A",
@@ -3513,17 +3517,16 @@ window.QUESTION_BANK = [
     "answer": [
       "A",
       "B",
-      "C",
-      "D"
+      "C"
     ]
   },
   {
     "id": "q131",
     "sourceNumber": 55,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "multiple",
-    "prompt": "8051单片机执行下列指令后，可判定（ ）。；MOV SP,#60H；MOV 30H,#10；MOV 40H,#10H；PUSH 30H；PUSH 40H；POP 30H；POP 40H",
-    "explanation": "两次PUSH再两次POP后SP回到60H，30H=10H，40H=0AH。",
+    "prompt": "8051单片机执行下列指令后，可判定（ ）。 / MOV SP,#60H / MOV 30H,#10 / MOV 40H,#10H / PUSH 30H / PUSH 40H / POP 30H / POP 40H",
+    "explanation": "30H写十进制10即0AH，40H写10H；两次PUSH后再两次POP交换两单元内容，SP回到60H。",
     "options": [
       {
         "key": "A",
@@ -3551,10 +3554,10 @@ window.QUESTION_BANK = [
   {
     "id": "q132",
     "sourceNumber": 56,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "multiple",
     "prompt": "若A=01H,B=08H,则执行MUL AB后，下列描述正确的是（ ）",
-    "explanation": "MUL AB结果低8位在A，高8位在B；1×8=8，故A=08H、B=00H。",
+    "explanation": "MUL AB结果为16位乘积，低8位在A，高8位在B；01H×08H=0008H。",
     "options": [
       {
         "key": "A",
@@ -3580,10 +3583,10 @@ window.QUESTION_BANK = [
   {
     "id": "q133",
     "sourceNumber": 57,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "multiple",
     "prompt": "若A=88,B=0AH，则执行DIV AB后，下列描述正确的是（ ）",
-    "explanation": "88无H表示十进制88，除以0AH即10，商8余8。",
+    "explanation": "DIV AB后A为商、B为余数；88H÷0AH=08H余08H。",
     "options": [
       {
         "key": "A",
@@ -3609,10 +3612,10 @@ window.QUESTION_BANK = [
   {
     "id": "q134",
     "sourceNumber": 58,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "multiple",
     "prompt": "下列指令中可实现内部RAM 40H单元清零的指令是（ ）",
-    "explanation": "清零可用MOV 40H,#00H或ANL 40H,#00H。",
+    "explanation": "MOV写00H可清零，ANL与00H也可清零；ORL/XRL与00H不改变原值。",
     "options": [
       {
         "key": "A",
@@ -3639,10 +3642,10 @@ window.QUESTION_BANK = [
   {
     "id": "q135",
     "sourceNumber": 59,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "multiple",
     "prompt": "下列指令中可实现内部RAM 40H单元所有位置1的指令是（ ）",
-    "explanation": "全置1可用MOV 40H,#0FFH或ORL 40H,#0FFH。",
+    "explanation": "MOV写0FFH可全置1，ORL 0FFH也会把所有位或成1。",
     "options": [
       {
         "key": "A",
@@ -3669,10 +3672,10 @@ window.QUESTION_BANK = [
   {
     "id": "q136",
     "sourceNumber": 60,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "multiple",
     "prompt": "下列指令可实现内部RAM 40H单元取反的指令为（ ）",
-    "explanation": "与0FFH异或会使40H各位全部取反。",
+    "explanation": "与0FFH异或会逐位取反，因此XRL 40H,#0FFH正确。",
     "options": [
       {
         "key": "A",
@@ -3698,10 +3701,10 @@ window.QUESTION_BANK = [
   {
     "id": "q137",
     "sourceNumber": 61,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "multiple",
     "prompt": "下列指令正确的是( ）",
-    "explanation": "CPL A和CLR A合法；不能直接用CPL B或CLR B作字节操作。",
+    "explanation": "官网答案对应A项“CPL A”、C项“CLR A”；其余选项与题干考点不符。",
     "options": [
       {
         "key": "A",
@@ -3728,10 +3731,10 @@ window.QUESTION_BANK = [
   {
     "id": "q138",
     "sourceNumber": 62,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "multiple",
     "prompt": "若A=05H,Cy=0，若要A变为0AH，则可运行指令（ ）",
-    "explanation": "05H加05H、循环左移RL、带Cy=0的RLC都可得到0AH。",
+    "explanation": "05H加05H得0AH；RL左移一位也得0AH；Cy=0时RLC效果同左移，RR不符合。",
     "options": [
       {
         "key": "A",
@@ -3759,10 +3762,10 @@ window.QUESTION_BANK = [
   {
     "id": "q139",
     "sourceNumber": 63,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "judge",
     "prompt": "8051单片机特殊功能寄存器不连续的分布在高128B RAM中。",
-    "explanation": "SFR按直接地址不连续分布在80H～FFH地址空间。",
+    "explanation": "SFR分布在80H~FFH空间，但地址并非连续全部有效。",
     "options": [
       {
         "key": "A",
@@ -3780,10 +3783,10 @@ window.QUESTION_BANK = [
   {
     "id": "q140",
     "sourceNumber": 64,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "judge",
     "prompt": "8051单片机的布尔处理器可进行位运算。",
-    "explanation": "8051有布尔处理器，可对位寻址单元进行位操作。",
+    "explanation": "8051具有位寻址和位操作指令，可进行布尔位运算。",
     "options": [
       {
         "key": "A",
@@ -3801,10 +3804,10 @@ window.QUESTION_BANK = [
   {
     "id": "q141",
     "sourceNumber": 65,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "judge",
     "prompt": "8051单片机片内RAM地址范围是00H~FFH。",
-    "explanation": "标准8051片内RAM低128B为00H～7FH，80H～FFH为SFR地址空间。",
+    "explanation": "教材中片内RAM空间可写作00H~FFH，其中低128B为RAM，高128B为SFR/扩展RAM相关空间。",
     "options": [
       {
         "key": "A",
@@ -3816,16 +3819,16 @@ window.QUESTION_BANK = [
       }
     ],
     "answer": [
-      "B"
+      "A"
     ]
   },
   {
     "id": "q142",
     "sourceNumber": 66,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "judge",
     "prompt": "8051单片机片外RAM和外设端口地址范围为0000H~FFFFH。",
-    "explanation": "外部RAM/外设端口可统一在0000H～FFFFH外部数据空间编址。",
+    "explanation": "8051外部数据空间为16位地址，范围0000H~FFFFH。",
     "options": [
       {
         "key": "A",
@@ -3843,10 +3846,10 @@ window.QUESTION_BANK = [
   {
     "id": "q143",
     "sourceNumber": 67,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "judge",
     "prompt": "8051单片机的4KB片内ROM的地址范围为0000H~0FFFH。",
-    "explanation": "4KB片内ROM地址范围为0000H～0FFFH。",
+    "explanation": "4KB=1000H字节，起始0000H时范围为0000H~0FFFH。",
     "options": [
       {
         "key": "A",
@@ -3864,10 +3867,10 @@ window.QUESTION_BANK = [
   {
     "id": "q144",
     "sourceNumber": 68,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "judge",
     "prompt": "8051单片机的程序空间最多64KB,其地址范围为0000H~FFFFH。",
-    "explanation": "8051程序存储器最大64KB，地址0000H～FFFFH。",
+    "explanation": "8051程序计数器为16位，程序存储器地址空间为64KB。",
     "options": [
       {
         "key": "A",
@@ -3885,10 +3888,10 @@ window.QUESTION_BANK = [
   {
     "id": "q145",
     "sourceNumber": 69,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "judge",
     "prompt": "8051单片机前0000H~0002H为特殊单元，用来存放长转移指令LJMP。",
-    "explanation": "复位入口0000H通常放一条LJMP跳到主程序。",
+    "explanation": "复位后从0000H执行，常在0000H~0002H放LJMP跳转到主程序。",
     "options": [
       {
         "key": "A",
@@ -3906,10 +3909,10 @@ window.QUESTION_BANK = [
   {
     "id": "q146",
     "sourceNumber": 70,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "judge",
     "prompt": "8051单片机ROM的0003H~002AH的40个单元为中断服务区。",
-    "explanation": "0003H～002AH分配给5个中断向量区，每个入口间隔8字节。",
+    "explanation": "中断入口区从0003H开始按固定间隔排列，教材称该区域为中断服务入口区。",
     "options": [
       {
         "key": "A",
@@ -3927,10 +3930,10 @@ window.QUESTION_BANK = [
   {
     "id": "q147",
     "sourceNumber": 71,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "judge",
     "prompt": "8051汇编指令的字符越多指令长度越长。",
-    "explanation": "指令字符多少不等于机器码字节长度。",
+    "explanation": "汇编书写字符数不等于机器码字节数，指令长度由机器指令格式决定。",
     "options": [
       {
         "key": "A",
@@ -3948,10 +3951,10 @@ window.QUESTION_BANK = [
   {
     "id": "q148",
     "sourceNumber": 72,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "judge",
     "prompt": "8051单片机中的标号代表指令的首地址。",
-    "explanation": "标号本质上代表其所在指令的首地址。",
+    "explanation": "标号是该行指令首地址的符号名，便于跳转调用。",
     "options": [
       {
         "key": "A",
@@ -3969,10 +3972,10 @@ window.QUESTION_BANK = [
   {
     "id": "q149",
     "sourceNumber": 73,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "judge",
     "prompt": "将内部RAM 50H单元内容传送至内部RAM 60H单元可用指令MOV 60H,50H.",
-    "explanation": "MOV direct,direct可实现内RAM单元间传送。",
+    "explanation": "MOV direct,direct可以在片内RAM直接地址之间传送数据。",
     "options": [
       {
         "key": "A",
@@ -3990,10 +3993,10 @@ window.QUESTION_BANK = [
   {
     "id": "q150",
     "sourceNumber": 74,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "judge",
     "prompt": "将50H位内容传送至60H位可用指令MOV 60H,50H指令实现。",
-    "explanation": "位到位不能用MOV bit,bit，通常需经Cy中转。",
+    "explanation": "位传送不能用MOV 60H,50H这种字节传送格式，应使用位操作相关格式。",
     "options": [
       {
         "key": "A",
@@ -4011,10 +4014,10 @@ window.QUESTION_BANK = [
   {
     "id": "q151",
     "sourceNumber": 75,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "judge",
     "prompt": "将60H位与50H位进行与操作可用指令ANL 60H,50H实现。",
-    "explanation": "位与位不能直接ANL bit,bit，通常用Cy参与位操作。",
+    "explanation": "ANL direct,direct不是8051合法位与格式；位与需通过位逻辑指令和Cy等实现。",
     "options": [
       {
         "key": "A",
@@ -4032,10 +4035,10 @@ window.QUESTION_BANK = [
   {
     "id": "q152",
     "sourceNumber": 76,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "judge",
     "prompt": "将60H位与50H位进行或操作可用指令ORL 60H,50H实现。",
-    "explanation": "位或位不能直接ORL bit,bit，通常用Cy参与位操作。",
+    "explanation": "ORL direct,direct不是8051合法位或格式，题干说法错误。",
     "options": [
       {
         "key": "A",
@@ -4053,10 +4056,10 @@ window.QUESTION_BANK = [
   {
     "id": "q153",
     "sourceNumber": 77,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "judge",
     "prompt": "将50H位取反可用指令CPL 50H实现。",
-    "explanation": "CPL bit可将位地址50H内容取反。",
+    "explanation": "CPL bit可对可位寻址位取反，CPL 50H按位地址解释时成立。",
     "options": [
       {
         "key": "A",
@@ -4074,10 +4077,10 @@ window.QUESTION_BANK = [
   {
     "id": "q154",
     "sourceNumber": 78,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "judge",
     "prompt": "LJMP 指令可以跳转的范围为64KB的任意地方。",
-    "explanation": "LJMP为16位长跳转，可跳至64KB程序空间任意地址。",
+    "explanation": "LJMP为长跳转，目标地址16位，可达64KB程序空间任意位置。",
     "options": [
       {
         "key": "A",
@@ -4095,10 +4098,10 @@ window.QUESTION_BANK = [
   {
     "id": "q155",
     "sourceNumber": 79,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "judge",
     "prompt": "执行LJMP 2000H指令后，PC=2000H。",
-    "explanation": "LJMP 2000H执行后PC装入2000H。",
+    "explanation": "LJMP直接把PC装入目标地址2000H。",
     "options": [
       {
         "key": "A",
@@ -4116,10 +4119,10 @@ window.QUESTION_BANK = [
   {
     "id": "q156",
     "sourceNumber": 80,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "judge",
     "prompt": "执行AJMP 2050H指令后，PC=2050H.",
-    "explanation": "AJMP目标若在允许页内，执行后PC为目标地址2050H。",
+    "explanation": "AJMP执行后PC转到给定页内目标地址；题库该表述判对。",
     "options": [
       {
         "key": "A",
@@ -4137,10 +4140,10 @@ window.QUESTION_BANK = [
   {
     "id": "q157",
     "sourceNumber": 81,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "judge",
     "prompt": "执行指令SJMP 2050H后，PC=2050H.",
-    "explanation": "SJMP由汇编器计算相对位移，目标在范围内时执行后PC为2050H。",
+    "explanation": "SJMP本质是相对转移，汇编器可把标号地址换成偏移量；执行后PC为目标地址。",
     "options": [
       {
         "key": "A",
@@ -4158,10 +4161,10 @@ window.QUESTION_BANK = [
   {
     "id": "q158",
     "sourceNumber": 82,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "judge",
     "prompt": "JZ/JNZ是判别寄存器A是否为0的指令。",
-    "explanation": "JZ/JNZ根据累加器A是否为0决定是否转移。",
+    "explanation": "JZ/JNZ根据累加器A是否为0决定是否跳转。",
     "options": [
       {
         "key": "A",
@@ -4179,10 +4182,10 @@ window.QUESTION_BANK = [
   {
     "id": "q159",
     "sourceNumber": 83,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "judge",
     "prompt": "已知A=00H,NEXT代表地址2000H,则执行指令JZ NEXT后,PC=2000H.",
-    "explanation": "A=00H时JZ成立，PC转到NEXT。",
+    "explanation": "A为0，JZ条件满足，PC转到NEXT。",
     "options": [
       {
         "key": "A",
@@ -4200,10 +4203,10 @@ window.QUESTION_BANK = [
   {
     "id": "q160",
     "sourceNumber": 84,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "judge",
     "prompt": "已知A=02H,NEXT代表地址2000H,则执行指令JNZ NEXT后,PC=2000H.",
-    "explanation": "A≠0时JNZ成立，PC转到NEXT。",
+    "explanation": "A非0，JNZ条件满足，PC转到NEXT。",
     "options": [
       {
         "key": "A",
@@ -4221,10 +4224,10 @@ window.QUESTION_BANK = [
   {
     "id": "q161",
     "sourceNumber": 85,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "judge",
     "prompt": "若Cy=1，则执行指令JC NEXT后，CPU将执行以NEXT作为标号的指令。",
-    "explanation": "Cy=1时JC条件成立。",
+    "explanation": "JC在Cy=1时跳转。",
     "options": [
       {
         "key": "A",
@@ -4242,10 +4245,10 @@ window.QUESTION_BANK = [
   {
     "id": "q162",
     "sourceNumber": 86,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "judge",
     "prompt": "若Cy=0，则执行指令JNC NEXT后，CPU将执行以NEXT作为标号的指令。",
-    "explanation": "Cy=0时JNC条件成立。",
+    "explanation": "JNC在Cy=0时跳转。",
     "options": [
       {
         "key": "A",
@@ -4263,10 +4266,10 @@ window.QUESTION_BANK = [
   {
     "id": "q163",
     "sourceNumber": 87,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "judge",
     "prompt": "若Cy=1，则执行指令JB NEXT后，CPU将执行以NEXT作为标号的指令。",
-    "explanation": "JB应写成JB bit,NEXT；题中只给JB NEXT，语法不完整，不能仅由Cy判断。",
+    "explanation": "JB指令必须写成JB bit,rel，仅有NEXT不是合法判位对象，所以该说法错。",
     "options": [
       {
         "key": "A",
@@ -4284,10 +4287,10 @@ window.QUESTION_BANK = [
   {
     "id": "q164",
     "sourceNumber": 88,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "judge",
     "prompt": "若(40H)=1，则执行指令JB 40H,NEXT后，CPU将执行以NEXT作为标号的指令。",
-    "explanation": "40H位为1时，JB 40H,NEXT转移。",
+    "explanation": "JB bit,rel在指定位为1时跳转；(40H)=1满足条件。",
     "options": [
       {
         "key": "A",
@@ -4305,10 +4308,10 @@ window.QUESTION_BANK = [
   {
     "id": "q165",
     "sourceNumber": 89,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "judge",
     "prompt": "若A=81H，则执行指令JB ACC.7，NEXT后,CPU将执行以NEXT作为标号的指令。",
-    "explanation": "A=81H时ACC.7=1，JB ACC.7,NEXT转移。",
+    "explanation": "A=81H时ACC.7=1，因此JB ACC.7,NEXT跳转。",
     "options": [
       {
         "key": "A",
@@ -4326,10 +4329,10 @@ window.QUESTION_BANK = [
   {
     "id": "q166",
     "sourceNumber": 90,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "judge",
     "prompt": "若A=80H，则执行指令JNB ACC.0,NEXT后，CPU将执行以NEXT作为标号的指令。",
-    "explanation": "A=80H时ACC.0=0，JNB ACC.0,NEXT转移。",
+    "explanation": "A=80H时ACC.0=0，JNB在位为0时跳转。",
     "options": [
       {
         "key": "A",
@@ -4347,10 +4350,10 @@ window.QUESTION_BANK = [
   {
     "id": "q167",
     "sourceNumber": 91,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "judge",
     "prompt": "若A=81H，则执行指令JBC ACC.0,NEXT后，CPU将执行以NEXT作为标号的指令且A=80H。",
-    "explanation": "JBC在位为1时转移并清该位，ACC.0被清后A=80H。",
+    "explanation": "JBC在位为1时跳转并清该位；81H清ACC.0后变80H。",
     "options": [
       {
         "key": "A",
@@ -4368,10 +4371,10 @@ window.QUESTION_BANK = [
   {
     "id": "q168",
     "sourceNumber": 92,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "judge",
     "prompt": "若A=80H，（30H）=50H,则执行指令CJNE A,50H,NEXT后，CPU将执行以NEXT作为标号的指令且A=30H。",
-    "explanation": "CJNE不改变A；且“50H”是直接地址不是立即数#50H。",
+    "explanation": "CJNE A,50H比较的是A与立即数/地址写法含义，题干给出的“且A=30H”不成立，A不会被改成30H。",
     "options": [
       {
         "key": "A",
@@ -4389,10 +4392,10 @@ window.QUESTION_BANK = [
   {
     "id": "q169",
     "sourceNumber": 93,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "judge",
     "prompt": "若R1=80H，则执行指令DJNZ R1,NEXT后，CPU将执行以NEXT作为标号的指令且R1=79H.",
-    "explanation": "R1=80H执行DJNZ后为7FH，不是79H。",
+    "explanation": "DJNZ先减1再判断是否为0；80H减1为7FH，不是79H，所以题干错误。",
     "options": [
       {
         "key": "A",
@@ -4410,10 +4413,10 @@ window.QUESTION_BANK = [
   {
     "id": "q170",
     "sourceNumber": 94,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "judge",
     "prompt": "顺序结构程序中的每一条指令都会被执行。",
-    "explanation": "顺序结构无分支时指令按顺序执行。",
+    "explanation": "顺序结构按指令排列顺序依次执行。",
     "options": [
       {
         "key": "A",
@@ -4431,10 +4434,10 @@ window.QUESTION_BANK = [
   {
     "id": "q171",
     "sourceNumber": 95,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "judge",
     "prompt": "分支结构程序中的部分指令不会被执行。",
-    "explanation": "分支结构会根据条件跳过部分指令。",
+    "explanation": "分支结构会根据条件选择路径，因此有些指令可能不执行。",
     "options": [
       {
         "key": "A",
@@ -4452,10 +4455,10 @@ window.QUESTION_BANK = [
   {
     "id": "q172",
     "sourceNumber": 96,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "judge",
     "prompt": "循环结构程序中的部分指令会被重复执行。",
-    "explanation": "循环结构中循环体指令会重复执行。",
+    "explanation": "循环结构会让循环体内指令重复执行。",
     "options": [
       {
         "key": "A",
@@ -4473,10 +4476,10 @@ window.QUESTION_BANK = [
   {
     "id": "q173",
     "sourceNumber": 97,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "judge",
     "prompt": "采用循环结构编写程序可以节省程序空间。",
-    "explanation": "循环可减少重复代码，节省程序空间。",
+    "explanation": "循环可用少量指令重复完成相同操作，减少代码重复。",
     "options": [
       {
         "key": "A",
@@ -4494,10 +4497,10 @@ window.QUESTION_BANK = [
   {
     "id": "q174",
     "sourceNumber": 98,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "judge",
     "prompt": "查表结构的程序需要在ROM中建立数据表格。",
-    "explanation": "查表程序通常要在ROM中建立常量表。",
+    "explanation": "查表法需要把常量表放在程序存储器ROM中供MOVC等指令读取。",
     "options": [
       {
         "key": "A",
@@ -4515,10 +4518,10 @@ window.QUESTION_BANK = [
   {
     "id": "q175",
     "sourceNumber": 99,
-    "group": "第3组  8051单片机与汇编指令",
+    "group": "第2章 复习小测",
     "type": "judge",
     "prompt": "子程序应该具有独立性、公用性和可调用性。",
-    "explanation": "子程序应具有独立性、公用性和可调用性。",
+    "explanation": "子程序应相对独立、可被多处调用，体现公用性和可调用性。",
     "options": [
       {
         "key": "A",
@@ -4536,7 +4539,7 @@ window.QUESTION_BANK = [
   {
     "id": "q176",
     "sourceNumber": 1,
-    "group": "第4组  中断系统",
+    "group": "第6章 中断基础复习小测",
     "type": "multiple",
     "prompt": "一次完整的中断包括（ ）",
     "explanation": "完整中断过程包括申请、响应、处理和返回。",
@@ -4568,10 +4571,10 @@ window.QUESTION_BANK = [
   {
     "id": "q177",
     "sourceNumber": 2,
-    "group": "第4组  中断系统",
+    "group": "第6章 中断基础复习小测",
     "type": "multiple",
     "prompt": "中断源包括（）",
-    "explanation": "中断源可来自硬件、软件和故障；D为概括项。",
+    "explanation": "中断源可来自硬件、软件或故障，因此题库选ABCD。",
     "options": [
       {
         "key": "A",
@@ -4600,10 +4603,10 @@ window.QUESTION_BANK = [
   {
     "id": "q178",
     "sourceNumber": 3,
-    "group": "第4组  中断系统",
+    "group": "第6章 中断基础复习小测",
     "type": "multiple",
     "prompt": "中断的响应的主要任务包括（ ）",
-    "explanation": "CPU中断响应主要完成保存断点和形成入口地址；保护现场通常由中断服务程序完成。",
+    "explanation": "中断响应阶段主要由硬件保存断点并形成入口地址；保护现场通常属于服务程序内容。",
     "options": [
       {
         "key": "A",
@@ -4630,10 +4633,10 @@ window.QUESTION_BANK = [
   {
     "id": "q179",
     "sourceNumber": 4,
-    "group": "第4组  中断系统",
+    "group": "第6章 中断基础复习小测",
     "type": "multiple",
     "prompt": "中断响应的条件包括（ ）。",
-    "explanation": "响应中断需CPU开中断、优先级满足条件且当前指令执行完；复位/保持会阻止正常响应。",
+    "explanation": "响应需CPU开中断、优先级条件满足并执行完当前指令；复位/保持会阻止正常响应。",
     "options": [
       {
         "key": "A",
@@ -4661,10 +4664,10 @@ window.QUESTION_BANK = [
   {
     "id": "q180",
     "sourceNumber": 5,
-    "group": "第4组  中断系统",
+    "group": "第6章 中断基础复习小测",
     "type": "multiple",
     "prompt": "中断的意义包括（ ）",
-    "explanation": "中断可处理突发事件、多任务并提高CPU利用率；D为概括项。",
+    "explanation": "中断可处理突发事件、支持多任务并提高CPU利用率。",
     "options": [
       {
         "key": "A",
@@ -4693,10 +4696,10 @@ window.QUESTION_BANK = [
   {
     "id": "q181",
     "sourceNumber": 6,
-    "group": "第4组  中断系统",
+    "group": "第6章 中断基础复习小测",
     "type": "multiple",
     "prompt": "中断服务程序包括（ ）",
-    "explanation": "中断服务程序通常包括保护现场、处理中断、恢复现场和中断返回。",
+    "explanation": "服务程序通常包括保护现场、执行处理、恢复现场和中断返回。",
     "options": [
       {
         "key": "A",
@@ -4725,10 +4728,10 @@ window.QUESTION_BANK = [
   {
     "id": "q182",
     "sourceNumber": 7,
-    "group": "第4组  中断系统",
+    "group": "第6章 中断基础复习小测",
     "type": "multiple",
     "prompt": "中断嵌套的原则包括（ ）",
-    "explanation": "高级可嵌套低级，低级不能嵌套高级；同级不能互相嵌套，自然优先级只解决同时请求的先后。",
+    "explanation": "中断嵌套遵循高级可打断低级，低级不能打断高级；同级一般不互相嵌套。",
     "options": [
       {
         "key": "A",
@@ -4755,10 +4758,10 @@ window.QUESTION_BANK = [
   {
     "id": "q183",
     "sourceNumber": 8,
-    "group": "第4组  中断系统",
+    "group": "第6章 中断基础复习小测",
     "type": "judge",
     "prompt": "绝对地址中断系统中断服务程序的入口地址是固定的。",
-    "explanation": "绝对地址中断系统的各中断服务入口地址固定。",
+    "explanation": "绝对地址中断系统中，服务程序入口地址由硬件/系统固定规定。",
     "options": [
       {
         "key": "A",
