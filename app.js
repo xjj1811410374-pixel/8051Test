@@ -19,8 +19,14 @@ const state = {
     wrong: 0,
   },
   wrongIds: new Set(),
-  history: [],
-  historyIndex: -1,
+  histories: {
+    all: [],
+    wrong: [],
+  },
+  historyIndex: {
+    all: -1,
+    wrong: -1,
+  },
   emptyMode: null,
   scoredTotal: 0,
   correctTotal: 0,
@@ -62,7 +68,7 @@ function currentSession() {
     return null;
   }
 
-  return state.history[state.historyIndex] || null;
+  return state.histories[state.mode][state.historyIndex[state.mode]] || null;
 }
 
 function getPool(mode) {
@@ -126,12 +132,15 @@ function createSession(mode) {
 }
 
 function pushSession(session) {
-  if (state.historyIndex < state.history.length - 1) {
-    state.history.splice(state.historyIndex + 1);
+  const history = state.histories[session.mode];
+  const index = state.historyIndex[session.mode];
+
+  if (index < history.length - 1) {
+    history.splice(index + 1);
   }
 
-  state.history.push(session);
-  state.historyIndex = state.history.length - 1;
+  history.push(session);
+  state.historyIndex[session.mode] = history.length - 1;
   renderSession(session);
 }
 
@@ -292,7 +301,7 @@ function renderSession(session) {
   elements.optionsList.replaceChildren();
   elements.fillDraft.value = "";
   elements.fillArea.hidden = session.question.type !== "fill";
-  elements.prevBtn.disabled = state.historyIndex <= 0;
+  elements.prevBtn.disabled = state.historyIndex[session.mode] <= 0;
   elements.nextBtn.disabled = false;
   elements.submitBtn.textContent = session.question.type === "fill" ? "查看答案" : "提交答案";
   elements.submitBtn.disabled =
@@ -326,7 +335,7 @@ function renderEmptyMode(mode) {
   elements.optionsList.replaceChildren();
   elements.fillDraft.value = "";
   elements.fillArea.hidden = true;
-  elements.prevBtn.disabled = state.historyIndex < 0;
+  elements.prevBtn.disabled = state.historyIndex[mode] < 0;
   elements.submitBtn.disabled = true;
   elements.nextBtn.disabled = mode === "wrong" && state.wrongIds.size === 0;
 }
@@ -342,12 +351,14 @@ function showNextSession(mode = state.mode) {
 }
 
 function showHistoryAt(index) {
-  if (index < 0 || index >= state.history.length) {
+  const history = state.histories[state.mode];
+
+  if (index < 0 || index >= history.length) {
     return;
   }
 
-  state.historyIndex = index;
-  renderSession(state.history[state.historyIndex]);
+  state.historyIndex[state.mode] = index;
+  renderSession(history[state.historyIndex[state.mode]]);
 }
 
 function addWrongQuestion(session) {
@@ -407,8 +418,11 @@ function goNext() {
   const session = currentSession();
   markSkippedAsWrong(session);
 
-  if (state.historyIndex < state.history.length - 1) {
-    showHistoryAt(state.historyIndex + 1);
+  const history = state.histories[state.mode];
+  const index = state.historyIndex[state.mode];
+
+  if (index < history.length - 1) {
+    showHistoryAt(index + 1);
     return;
   }
 
@@ -416,21 +430,29 @@ function goNext() {
 }
 
 function goPrev() {
-  if (state.emptyMode && state.historyIndex >= 0) {
-    renderSession(state.history[state.historyIndex]);
+  if (state.emptyMode && state.historyIndex[state.mode] >= 0) {
+    const history = state.histories[state.mode];
+    renderSession(history[state.historyIndex[state.mode]]);
     return;
   }
 
-  if (state.historyIndex > 0) {
-    showHistoryAt(state.historyIndex - 1);
+  if (state.historyIndex[state.mode] > 0) {
+    showHistoryAt(state.historyIndex[state.mode] - 1);
   }
 }
 
 function switchMode(mode) {
+  if (mode === state.mode && !state.emptyMode) {
+    return;
+  }
+
   state.mode = mode;
 
-  if (mode === "wrong") {
-    refillQueue("wrong");
+  const history = state.histories[mode];
+  const index = state.historyIndex[mode];
+  if (index >= 0 && history[index]) {
+    renderSession(history[index]);
+    return;
   }
 
   showNextSession(mode);
