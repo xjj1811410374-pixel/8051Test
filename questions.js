@@ -4,7 +4,7 @@ window.QUESTION_BANK = [
     "sourceNumber": 1,
     "group": "第1章 复习小测",
     "type": "single",
-    "prompt": "图灵算机设想中提到的足够长的磁带是指当前微型计算机的_________.",
+    "prompt": "图灵机设想中提到的足够长的磁带是指当前微型计算机的_________.",
     "explanation": "图灵机的磁带用于保存符号和中间结果，功能上对应现代计算机的存储器。",
     "options": [
       {
